@@ -1,0 +1,206 @@
+{
+  "schema_version": "0.1.0",
+  "status": "catalogue_index_executable_definitions_in_fault_models.json",
+  "faults": [
+    {
+      "id": "F001",
+      "name": "Fan efficiency degradation"
+    },
+    {
+      "id": "F002",
+      "name": "Fan flow-capacity deterioration"
+    },
+    {
+      "id": "F003",
+      "name": "Fan rotor imbalance"
+    },
+    {
+      "id": "F004",
+      "name": "Fan blade surface erosion"
+    },
+    {
+      "id": "F005",
+      "name": "LPC efficiency degradation"
+    },
+    {
+      "id": "F006",
+      "name": "LPC flow-capacity deterioration"
+    },
+    {
+      "id": "F007",
+      "name": "LPC fouling"
+    },
+    {
+      "id": "F008",
+      "name": "HPC efficiency degradation"
+    },
+    {
+      "id": "F009",
+      "name": "HPC flow-capacity deterioration"
+    },
+    {
+      "id": "F010",
+      "name": "HPC fouling"
+    },
+    {
+      "id": "F011",
+      "name": "Variable stator vane positioning fault"
+    },
+    {
+      "id": "F012",
+      "name": "Compressor stability deterioration"
+    },
+    {
+      "id": "F013",
+      "name": "HPT efficiency degradation"
+    },
+    {
+      "id": "F014",
+      "name": "HPT flow-capacity deterioration"
+    },
+    {
+      "id": "F015",
+      "name": "HPT cooling effectiveness deterioration"
+    },
+    {
+      "id": "F016",
+      "name": "HPT tip-clearance deterioration"
+    },
+    {
+      "id": "F017",
+      "name": "LPT efficiency degradation"
+    },
+    {
+      "id": "F018",
+      "name": "LPT flow-capacity deterioration"
+    },
+    {
+      "id": "F019",
+      "name": "LPT tip-clearance deterioration"
+    },
+    {
+      "id": "F020",
+      "name": "Fuel injector maldistribution"
+    },
+    {
+      "id": "F021",
+      "name": "Combustion efficiency deterioration"
+    },
+    {
+      "id": "F022",
+      "name": "Combustor thermal nonuniformity"
+    },
+    {
+      "id": "F023",
+      "name": "Fuel filter restriction"
+    },
+    {
+      "id": "F024",
+      "name": "Fuel pump degradation"
+    },
+    {
+      "id": "F025",
+      "name": "Fuel metering actuator bias"
+    },
+    {
+      "id": "F026",
+      "name": "Fuel metering response degradation"
+    },
+    {
+      "id": "F027",
+      "name": "Oil filter restriction"
+    },
+    {
+      "id": "F028",
+      "name": "Oil pump degradation"
+    },
+    {
+      "id": "F029",
+      "name": "External oil leakage"
+    },
+    {
+      "id": "F030",
+      "name": "Internal oil leakage"
+    },
+    {
+      "id": "F031",
+      "name": "Oil cooler effectiveness deterioration"
+    },
+    {
+      "id": "F032",
+      "name": "Oil scavenge restriction"
+    },
+    {
+      "id": "F033",
+      "name": "Oil pressure regulating valve fault"
+    },
+    {
+      "id": "F034",
+      "name": "Bearing wear"
+    },
+    {
+      "id": "F035",
+      "name": "Bearing lubrication deterioration"
+    },
+    {
+      "id": "F036",
+      "name": "Bearing friction increase"
+    },
+    {
+      "id": "F037",
+      "name": "Shaft misalignment"
+    },
+    {
+      "id": "F038",
+      "name": "Accessory gearbox degradation"
+    },
+    {
+      "id": "F039",
+      "name": "Seal leakage"
+    },
+    {
+      "id": "F040",
+      "name": "Bleed valve leakage"
+    },
+    {
+      "id": "F041",
+      "name": "Bleed valve positioning fault"
+    },
+    {
+      "id": "F042",
+      "name": "Bleed duct leakage"
+    },
+    {
+      "id": "F043",
+      "name": "Actuator response degradation"
+    },
+    {
+      "id": "F044",
+      "name": "Control feedback bias"
+    },
+    {
+      "id": "F045",
+      "name": "Temperature sensor bias"
+    },
+    {
+      "id": "F046",
+      "name": "Pressure sensor drift"
+    },
+    {
+      "id": "F047",
+      "name": "Rotational speed measurement bias"
+    },
+    {
+      "id": "F048",
+      "name": "Intermittent sensor dropout"
+    },
+    {
+      "id": "F049",
+      "name": "Sensor stuck-value fault"
+    },
+    {
+      "id": "F050",
+      "name": "Vibration sensor bias"
+    }
+  ]
+}

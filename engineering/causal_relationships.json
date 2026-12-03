@@ -1,0 +1,942 @@
+{
+  "schema_version": "1.0",
+  "items": [
+    {
+      "source_fault": "F001",
+      "target": "Nf",
+      "coefficient": -5,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F001",
+      "target": "Wf",
+      "coefficient": 4,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F001",
+      "target": "T50",
+      "coefficient": 3,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F002",
+      "target": "Nf",
+      "coefficient": -4,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F002",
+      "target": "P21",
+      "coefficient": -5,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F002",
+      "target": "Wf",
+      "coefficient": 2,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F003",
+      "target": "fan_vibration",
+      "coefficient": 1.4,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F003",
+      "target": "Nf",
+      "coefficient": -1,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F004",
+      "target": "fan_vibration",
+      "coefficient": 0.7,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F004",
+      "target": "P21",
+      "coefficient": -4,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F004",
+      "target": "Wf",
+      "coefficient": 2,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F005",
+      "target": "T24",
+      "coefficient": 5,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F005",
+      "target": "P24",
+      "coefficient": -4,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F005",
+      "target": "Wf",
+      "coefficient": 3,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F006",
+      "target": "P24",
+      "coefficient": -6,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F006",
+      "target": "T24",
+      "coefficient": 2,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F006",
+      "target": "Nf",
+      "coefficient": -2,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F007",
+      "target": "P24",
+      "coefficient": -4,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F007",
+      "target": "T24",
+      "coefficient": 4,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F007",
+      "target": "Wf",
+      "coefficient": 4,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F008",
+      "target": "T30",
+      "coefficient": 7,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F008",
+      "target": "Ps30",
+      "coefficient": -5,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F008",
+      "target": "Wf",
+      "coefficient": 5,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F009",
+      "target": "Ps30",
+      "coefficient": -7,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F009",
+      "target": "T30",
+      "coefficient": 2,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F009",
+      "target": "Wf",
+      "coefficient": 3,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F010",
+      "target": "Ps30",
+      "coefficient": -4,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F010",
+      "target": "T30",
+      "coefficient": 5,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F010",
+      "target": "Wf",
+      "coefficient": 6,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F011",
+      "target": "actuator_feedback",
+      "coefficient": -20,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F011",
+      "target": "Ps30",
+      "coefficient": -4,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F011",
+      "target": "T30",
+      "coefficient": 3,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F012",
+      "target": "core_vibration",
+      "coefficient": 0.8,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F012",
+      "target": "Ps30",
+      "coefficient": -4,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F012",
+      "target": "T30",
+      "coefficient": 3,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F013",
+      "target": "T48",
+      "coefficient": 7,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F013",
+      "target": "T50",
+      "coefficient": 5,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F013",
+      "target": "Wf",
+      "coefficient": 4,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F014",
+      "target": "P40",
+      "coefficient": -5,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F014",
+      "target": "T48",
+      "coefficient": 3,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F014",
+      "target": "Wf",
+      "coefficient": 2,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F015",
+      "target": "T48",
+      "coefficient": 9,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F015",
+      "target": "bleed_temperature",
+      "coefficient": 20,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F015",
+      "target": "Wf",
+      "coefficient": 2,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F016",
+      "target": "T48",
+      "coefficient": 7,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F016",
+      "target": "P40",
+      "coefficient": -4,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F016",
+      "target": "Wf",
+      "coefficient": 4,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F017",
+      "target": "T50",
+      "coefficient": 7,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F017",
+      "target": "Nf",
+      "coefficient": -4,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F017",
+      "target": "Wf",
+      "coefficient": 4,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F018",
+      "target": "P50",
+      "coefficient": -6,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F018",
+      "target": "T50",
+      "coefficient": 4,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F018",
+      "target": "Nf",
+      "coefficient": -2,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F019",
+      "target": "T50",
+      "coefficient": 6,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F019",
+      "target": "Nf",
+      "coefficient": -5,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F019",
+      "target": "P50",
+      "coefficient": -3,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F020",
+      "target": "T48",
+      "coefficient": 6,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F020",
+      "target": "core_vibration",
+      "coefficient": 0.4,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F020",
+      "target": "Wf",
+      "coefficient": 3,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F021",
+      "target": "T50",
+      "coefficient": 6,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F021",
+      "target": "Wf",
+      "coefficient": 7,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F021",
+      "target": "fuel_pressure",
+      "coefficient": -4,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F022",
+      "target": "T48",
+      "coefficient": 8,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F022",
+      "target": "bearing_temperature",
+      "coefficient": 5,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F022",
+      "target": "core_vibration",
+      "coefficient": 0.25,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F023",
+      "target": "fuel_filter_dp",
+      "coefficient": 15,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F023",
+      "target": "fuel_pressure",
+      "coefficient": -22,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F023",
+      "target": "Wf",
+      "coefficient": -2,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F024",
+      "target": "fuel_pressure",
+      "coefficient": -35,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F024",
+      "target": "Wf",
+      "coefficient": -4,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F024",
+      "target": "fuel_feedback",
+      "coefficient": -0.12,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F025",
+      "target": "fuel_feedback",
+      "coefficient": 0.2,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F025",
+      "target": "Wf",
+      "coefficient": 6,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F025",
+      "target": "T50",
+      "coefficient": 4,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F026",
+      "target": "fuel_feedback",
+      "coefficient": -0.16,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F026",
+      "target": "Wf",
+      "coefficient": -4,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F026",
+      "target": "fuel_pressure",
+      "coefficient": -8,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F027",
+      "target": "oil_filter_dp",
+      "coefficient": 12,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F027",
+      "target": "oil_supply",
+      "coefficient": -0.32,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F027",
+      "target": "oil_pressure",
+      "coefficient": -12,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F028",
+      "target": "oil_pressure",
+      "coefficient": -24,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F028",
+      "target": "oil_supply",
+      "coefficient": -0.4,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F028",
+      "target": "oil_temperature",
+      "coefficient": 8,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F029",
+      "target": "oil_quantity",
+      "coefficient": -35,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F029",
+      "target": "oil_pressure",
+      "coefficient": -8,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F029",
+      "target": "oil_supply",
+      "coefficient": -0.2,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F030",
+      "target": "oil_quantity",
+      "coefficient": -20,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F030",
+      "target": "oil_pressure",
+      "coefficient": -16,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F030",
+      "target": "oil_temperature",
+      "coefficient": 7,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F031",
+      "target": "oil_temperature",
+      "coefficient": 28,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F031",
+      "target": "bearing_temperature",
+      "coefficient": 10,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F031",
+      "target": "oil_pressure",
+      "coefficient": -4,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F032",
+      "target": "oil_scavenge",
+      "coefficient": -0.5,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F032",
+      "target": "oil_temperature",
+      "coefficient": 18,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F032",
+      "target": "oil_quantity",
+      "coefficient": -8,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F033",
+      "target": "oil_pressure",
+      "coefficient": -24,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F033",
+      "target": "oil_supply",
+      "coefficient": -0.2,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F033",
+      "target": "oil_temperature",
+      "coefficient": 5,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F034",
+      "target": "core_vibration",
+      "coefficient": 1.0,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F034",
+      "target": "bearing_temperature",
+      "coefficient": 18,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F034",
+      "target": "oil_temperature",
+      "coefficient": 8,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F035",
+      "target": "oil_supply",
+      "coefficient": -0.28,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F035",
+      "target": "bearing_temperature",
+      "coefficient": 24,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F035",
+      "target": "core_vibration",
+      "coefficient": 0.6,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F036",
+      "target": "bearing_temperature",
+      "coefficient": 28,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F036",
+      "target": "core_vibration",
+      "coefficient": 0.7,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F036",
+      "target": "oil_temperature",
+      "coefficient": 12,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F037",
+      "target": "core_vibration",
+      "coefficient": 1.2,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F037",
+      "target": "fan_vibration",
+      "coefficient": 0.35,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F037",
+      "target": "bearing_temperature",
+      "coefficient": 12,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F038",
+      "target": "core_vibration",
+      "coefficient": 1.3,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F038",
+      "target": "oil_temperature",
+      "coefficient": 10,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F038",
+      "target": "oil_filter_dp",
+      "coefficient": 4,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F039",
+      "target": "oil_quantity",
+      "coefficient": -18,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F039",
+      "target": "oil_pressure",
+      "coefficient": -9,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F039",
+      "target": "bleed_pressure",
+      "coefficient": -8,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F040",
+      "target": "bleed_pressure",
+      "coefficient": -22,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F040",
+      "target": "bleed_feedback",
+      "coefficient": 8,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F040",
+      "target": "Ps30",
+      "coefficient": -3,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F041",
+      "target": "bleed_feedback",
+      "coefficient": -22,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F041",
+      "target": "bleed_pressure",
+      "coefficient": -16,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F041",
+      "target": "T30",
+      "coefficient": 3,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F042",
+      "target": "bleed_pressure",
+      "coefficient": -30,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F042",
+      "target": "bleed_temperature",
+      "coefficient": -12,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F042",
+      "target": "Ps30",
+      "coefficient": -2,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F043",
+      "target": "actuator_feedback",
+      "coefficient": -24,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F043",
+      "target": "Ps30",
+      "coefficient": -3,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F043",
+      "target": "T30",
+      "coefficient": 2,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F044",
+      "target": "actuator_feedback",
+      "coefficient": 18,
+      "coefficient_units": "synthetic channel units",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F044",
+      "target": "Nf",
+      "coefficient": -3,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source_fault": "F044",
+      "target": "Wf",
+      "coefficient": 3,
+      "coefficient_units": "reference sigma",
+      "load_multiplier": "0.6 + 0.4 * normalized demand"
+    },
+    {
+      "source": "reduced oil supply",
+      "target": "bearing_temperature",
+      "coefficient": 25,
+      "lag_kernel": [
+        0.5,
+        0.3,
+        0.2
+      ]
+    },
+    {
+      "source": "reduced oil supply",
+      "target": "core_vibration",
+      "coefficient": 0.6,
+      "lag_kernel": [
+        0.5,
+        0.3,
+        0.2
+      ]
+    }
+  ]
+}

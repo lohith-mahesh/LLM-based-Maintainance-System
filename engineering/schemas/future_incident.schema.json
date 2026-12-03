@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:engine:future:incident:1.0",
+  "title": "incident",
+  "type": "object",
+  "required": [
+    "incident_id",
+    "engine_id",
+    "diagnostic_event_ids",
+    "start_time",
+    "end_time",
+    "investigation_status"
+  ],
+  "properties": {
+    "incident_id": {},
+    "engine_id": {},
+    "diagnostic_event_ids": {
+      "type": "array",
+      "items": {}
+    },
+    "start_time": {},
+    "end_time": {},
+    "investigation_status": {}
+  },
+  "x-status": "provisional interface; functionality not yet implemented"
+}

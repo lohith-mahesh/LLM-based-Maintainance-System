@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "id",
+    "condition",
+    "required_observations",
+    "exclusions",
+    "component_id",
+    "value",
+    "units",
+    "task_id",
+    "section_id",
+    "revision",
+    "synthetic"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "condition": {
+      "type": "string"
+    },
+    "required_observations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "exclusions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "component_id": {
+      "type": "string"
+    },
+    "value": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "units": {
+      "const": "represented flight cycles"
+    },
+    "task_id": {
+      "type": "string"
+    },
+    "section_id": {
+      "type": "string"
+    },
+    "revision": {
+      "type": "string"
+    },
+    "synthetic": {
+      "const": true
+    }
+  },
+  "additionalProperties": false
+}

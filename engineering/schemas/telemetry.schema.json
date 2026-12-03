@@ -1,0 +1,1436 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:engine:telemetry:1.0",
+  "title": "telemetry",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "engine_id",
+    "aircraft_id",
+    "flight_id",
+    "cycle",
+    "timestamp",
+    "sample_in_flight",
+    "reference_version",
+    "reference_ood",
+    "op_alt",
+    "op_Mach",
+    "op_TRA",
+    "op_T2",
+    "measured_T24",
+    "expected_T24",
+    "residual_T24",
+    "z_T24",
+    "relative_T24",
+    "measured_T30",
+    "expected_T30",
+    "residual_T30",
+    "z_T30",
+    "relative_T30",
+    "measured_T48",
+    "expected_T48",
+    "residual_T48",
+    "z_T48",
+    "relative_T48",
+    "measured_T50",
+    "expected_T50",
+    "residual_T50",
+    "z_T50",
+    "relative_T50",
+    "measured_P15",
+    "expected_P15",
+    "residual_P15",
+    "z_P15",
+    "relative_P15",
+    "measured_P2",
+    "expected_P2",
+    "residual_P2",
+    "z_P2",
+    "relative_P2",
+    "measured_P21",
+    "expected_P21",
+    "residual_P21",
+    "z_P21",
+    "relative_P21",
+    "measured_P24",
+    "expected_P24",
+    "residual_P24",
+    "z_P24",
+    "relative_P24",
+    "measured_Ps30",
+    "expected_Ps30",
+    "residual_Ps30",
+    "z_Ps30",
+    "relative_Ps30",
+    "measured_P40",
+    "expected_P40",
+    "residual_P40",
+    "z_P40",
+    "relative_P40",
+    "measured_P50",
+    "expected_P50",
+    "residual_P50",
+    "z_P50",
+    "relative_P50",
+    "measured_Nf",
+    "expected_Nf",
+    "residual_Nf",
+    "z_Nf",
+    "relative_Nf",
+    "measured_Nc",
+    "expected_Nc",
+    "residual_Nc",
+    "z_Nc",
+    "relative_Nc",
+    "measured_Wf",
+    "expected_Wf",
+    "residual_Wf",
+    "z_Wf",
+    "relative_Wf",
+    "measured_oil_pressure",
+    "expected_oil_pressure",
+    "residual_oil_pressure",
+    "z_oil_pressure",
+    "relative_oil_pressure",
+    "measured_oil_temperature",
+    "expected_oil_temperature",
+    "residual_oil_temperature",
+    "z_oil_temperature",
+    "relative_oil_temperature",
+    "measured_oil_quantity",
+    "expected_oil_quantity",
+    "residual_oil_quantity",
+    "z_oil_quantity",
+    "relative_oil_quantity",
+    "measured_oil_filter_dp",
+    "expected_oil_filter_dp",
+    "residual_oil_filter_dp",
+    "z_oil_filter_dp",
+    "relative_oil_filter_dp",
+    "measured_oil_supply",
+    "expected_oil_supply",
+    "residual_oil_supply",
+    "z_oil_supply",
+    "relative_oil_supply",
+    "measured_oil_scavenge",
+    "expected_oil_scavenge",
+    "residual_oil_scavenge",
+    "z_oil_scavenge",
+    "relative_oil_scavenge",
+    "measured_fuel_pressure",
+    "expected_fuel_pressure",
+    "residual_fuel_pressure",
+    "z_fuel_pressure",
+    "relative_fuel_pressure",
+    "measured_fuel_filter_dp",
+    "expected_fuel_filter_dp",
+    "residual_fuel_filter_dp",
+    "z_fuel_filter_dp",
+    "relative_fuel_filter_dp",
+    "measured_fuel_command",
+    "expected_fuel_command",
+    "residual_fuel_command",
+    "z_fuel_command",
+    "relative_fuel_command",
+    "measured_fuel_feedback",
+    "expected_fuel_feedback",
+    "residual_fuel_feedback",
+    "z_fuel_feedback",
+    "relative_fuel_feedback",
+    "measured_fan_vibration",
+    "expected_fan_vibration",
+    "residual_fan_vibration",
+    "z_fan_vibration",
+    "relative_fan_vibration",
+    "measured_core_vibration",
+    "expected_core_vibration",
+    "residual_core_vibration",
+    "z_core_vibration",
+    "relative_core_vibration",
+    "measured_bearing_temperature",
+    "expected_bearing_temperature",
+    "residual_bearing_temperature",
+    "z_bearing_temperature",
+    "relative_bearing_temperature",
+    "measured_bleed_pressure",
+    "expected_bleed_pressure",
+    "residual_bleed_pressure",
+    "z_bleed_pressure",
+    "relative_bleed_pressure",
+    "measured_bleed_temperature",
+    "expected_bleed_temperature",
+    "residual_bleed_temperature",
+    "z_bleed_temperature",
+    "relative_bleed_temperature",
+    "measured_bleed_command",
+    "expected_bleed_command",
+    "residual_bleed_command",
+    "z_bleed_command",
+    "relative_bleed_command",
+    "measured_bleed_feedback",
+    "expected_bleed_feedback",
+    "residual_bleed_feedback",
+    "z_bleed_feedback",
+    "relative_bleed_feedback",
+    "measured_actuator_command",
+    "expected_actuator_command",
+    "residual_actuator_command",
+    "z_actuator_command",
+    "relative_actuator_command",
+    "measured_actuator_feedback",
+    "expected_actuator_feedback",
+    "residual_actuator_feedback",
+    "z_actuator_feedback",
+    "relative_actuator_feedback",
+    "quality_T30_missing"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "engine_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "aircraft_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "flight_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "cycle": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "timestamp": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time",
+      "description": "UTC. Parquet stores timezone-naive values interpreted as UTC."
+    },
+    "sample_in_flight": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "reference_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "reference_ood": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "op_alt": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "op_Mach": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "op_TRA": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "op_T2": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_T24": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "expected_T24": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "residual_T24": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "z_T24": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "relative_T24": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_T30": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "expected_T30": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "residual_T30": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "z_T30": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "relative_T30": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_T48": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "expected_T48": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "residual_T48": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "z_T48": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "relative_T48": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_T50": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "expected_T50": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "residual_T50": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "z_T50": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "relative_T50": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_P15": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "expected_P15": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "residual_P15": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "z_P15": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "relative_P15": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_P2": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "expected_P2": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "residual_P2": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "z_P2": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "relative_P2": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_P21": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "expected_P21": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "residual_P21": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "z_P21": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "relative_P21": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_P24": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "expected_P24": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "residual_P24": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "z_P24": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "relative_P24": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_Ps30": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "expected_Ps30": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "residual_Ps30": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "z_Ps30": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "relative_Ps30": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_P40": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "expected_P40": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "residual_P40": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "z_P40": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "relative_P40": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_P50": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "expected_P50": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "residual_P50": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "z_P50": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "relative_P50": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_Nf": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "expected_Nf": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "residual_Nf": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "z_Nf": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "relative_Nf": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_Nc": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "expected_Nc": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "residual_Nc": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "z_Nc": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "relative_Nc": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_Wf": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "expected_Wf": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "residual_Wf": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "z_Wf": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "relative_Wf": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_oil_pressure": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "expected_oil_pressure": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "residual_oil_pressure": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "z_oil_pressure": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "relative_oil_pressure": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_oil_temperature": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "expected_oil_temperature": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "residual_oil_temperature": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "z_oil_temperature": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "relative_oil_temperature": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_oil_quantity": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "expected_oil_quantity": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "residual_oil_quantity": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "z_oil_quantity": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "relative_oil_quantity": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_oil_filter_dp": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "expected_oil_filter_dp": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "residual_oil_filter_dp": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "z_oil_filter_dp": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "relative_oil_filter_dp": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_oil_supply": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "expected_oil_supply": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "residual_oil_supply": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "z_oil_supply": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "relative_oil_supply": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_oil_scavenge": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "expected_oil_scavenge": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "residual_oil_scavenge": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "z_oil_scavenge": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "relative_oil_scavenge": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_fuel_pressure": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "expected_fuel_pressure": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "residual_fuel_pressure": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "z_fuel_pressure": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "relative_fuel_pressure": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_fuel_filter_dp": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "expected_fuel_filter_dp": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "residual_fuel_filter_dp": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "z_fuel_filter_dp": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "relative_fuel_filter_dp": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_fuel_command": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "expected_fuel_command": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "residual_fuel_command": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "z_fuel_command": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "relative_fuel_command": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_fuel_feedback": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "expected_fuel_feedback": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "residual_fuel_feedback": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "z_fuel_feedback": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "relative_fuel_feedback": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_fan_vibration": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "expected_fan_vibration": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "residual_fan_vibration": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "z_fan_vibration": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "relative_fan_vibration": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_core_vibration": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "expected_core_vibration": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "residual_core_vibration": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "z_core_vibration": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "relative_core_vibration": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_bearing_temperature": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "expected_bearing_temperature": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "residual_bearing_temperature": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "z_bearing_temperature": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "relative_bearing_temperature": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_bleed_pressure": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "expected_bleed_pressure": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "residual_bleed_pressure": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "z_bleed_pressure": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "relative_bleed_pressure": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_bleed_temperature": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "expected_bleed_temperature": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "residual_bleed_temperature": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "z_bleed_temperature": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "relative_bleed_temperature": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_bleed_command": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "expected_bleed_command": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "residual_bleed_command": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "z_bleed_command": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "relative_bleed_command": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_bleed_feedback": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "expected_bleed_feedback": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "residual_bleed_feedback": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "z_bleed_feedback": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "relative_bleed_feedback": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_actuator_command": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "expected_actuator_command": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "residual_actuator_command": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "z_actuator_command": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "relative_actuator_command": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_actuator_feedback": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "expected_actuator_feedback": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "residual_actuator_feedback": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "z_actuator_feedback": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "relative_actuator_feedback": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "quality_T30_missing": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    }
+  },
+  "additionalProperties": false,
+  "x-storage": "Parquet; numerical NaN values require conversion to null before JSON serialization."
+}

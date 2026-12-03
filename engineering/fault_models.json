@@ -1,0 +1,1473 @@
+{
+  "schema_version": "1.0",
+  "items": [
+    {
+      "id": "F001",
+      "name": "Fan efficiency degradation",
+      "component_id": "CMP-003",
+      "category": "physical",
+      "mode": "progressive",
+      "effects": {
+        "Nf": -5,
+        "Wf": 4,
+        "T50": 3
+      },
+      "task_id": "TASK-003",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F001",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "Nf",
+      "secondary_effects": [
+        "Wf",
+        "T50"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "35-cycle ramp",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F002",
+      "name": "Fan flow-capacity deterioration",
+      "component_id": "CMP-003",
+      "category": "physical",
+      "mode": "progressive",
+      "effects": {
+        "Nf": -4,
+        "P21": -5,
+        "Wf": 2
+      },
+      "task_id": "TASK-003",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F002",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "Nf",
+      "secondary_effects": [
+        "P21",
+        "Wf"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "35-cycle ramp",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F003",
+      "name": "Fan rotor imbalance",
+      "component_id": "CMP-004",
+      "category": "physical",
+      "mode": "progressive",
+      "effects": {
+        "fan_vibration": 1.4,
+        "Nf": -1
+      },
+      "task_id": "TASK-004",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F003",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "fan_vibration",
+      "secondary_effects": [
+        "Nf"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "35-cycle ramp",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F004",
+      "name": "Fan blade surface erosion",
+      "component_id": "CMP-003",
+      "category": "physical",
+      "mode": "progressive",
+      "effects": {
+        "fan_vibration": 0.7,
+        "P21": -4,
+        "Wf": 2
+      },
+      "task_id": "TASK-003",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F004",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "fan_vibration",
+      "secondary_effects": [
+        "P21",
+        "Wf"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "35-cycle ramp",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F005",
+      "name": "LPC efficiency degradation",
+      "component_id": "CMP-006",
+      "category": "physical",
+      "mode": "progressive",
+      "effects": {
+        "T24": 5,
+        "P24": -4,
+        "Wf": 3
+      },
+      "task_id": "TASK-006",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F005",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "T24",
+      "secondary_effects": [
+        "P24",
+        "Wf"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "35-cycle ramp",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F006",
+      "name": "LPC flow-capacity deterioration",
+      "component_id": "CMP-006",
+      "category": "physical",
+      "mode": "progressive",
+      "effects": {
+        "P24": -6,
+        "T24": 2,
+        "Nf": -2
+      },
+      "task_id": "TASK-006",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F006",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "P24",
+      "secondary_effects": [
+        "T24",
+        "Nf"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "35-cycle ramp",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F007",
+      "name": "LPC fouling",
+      "component_id": "CMP-006",
+      "category": "physical",
+      "mode": "progressive",
+      "effects": {
+        "P24": -4,
+        "T24": 4,
+        "Wf": 4
+      },
+      "task_id": "TASK-006",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F007",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "P24",
+      "secondary_effects": [
+        "T24",
+        "Wf"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "35-cycle ramp",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F008",
+      "name": "HPC efficiency degradation",
+      "component_id": "CMP-008",
+      "category": "physical",
+      "mode": "progressive",
+      "effects": {
+        "T30": 7,
+        "Ps30": -5,
+        "Wf": 5
+      },
+      "task_id": "TASK-008",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F008",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "T30",
+      "secondary_effects": [
+        "Ps30",
+        "Wf"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "35-cycle ramp",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F009",
+      "name": "HPC flow-capacity deterioration",
+      "component_id": "CMP-008",
+      "category": "physical",
+      "mode": "progressive",
+      "effects": {
+        "Ps30": -7,
+        "T30": 2,
+        "Wf": 3
+      },
+      "task_id": "TASK-008",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F009",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "Ps30",
+      "secondary_effects": [
+        "T30",
+        "Wf"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "35-cycle ramp",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F010",
+      "name": "HPC fouling",
+      "component_id": "CMP-008",
+      "category": "physical",
+      "mode": "progressive",
+      "effects": {
+        "Ps30": -4,
+        "T30": 5,
+        "Wf": 6
+      },
+      "task_id": "TASK-008",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F010",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "Ps30",
+      "secondary_effects": [
+        "T30",
+        "Wf"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "35-cycle ramp",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F011",
+      "name": "Variable stator vane positioning fault",
+      "component_id": "CMP-009",
+      "category": "physical",
+      "mode": "abrupt",
+      "effects": {
+        "actuator_feedback": -20,
+        "Ps30": -4,
+        "T30": 3
+      },
+      "task_id": "TASK-009",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F011",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "actuator_feedback",
+      "secondary_effects": [
+        "Ps30",
+        "T30"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "step",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F012",
+      "name": "Compressor stability deterioration",
+      "component_id": "CMP-008",
+      "category": "physical",
+      "mode": "abrupt",
+      "effects": {
+        "core_vibration": 0.8,
+        "Ps30": -4,
+        "T30": 3
+      },
+      "task_id": "TASK-008",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F012",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "core_vibration",
+      "secondary_effects": [
+        "Ps30",
+        "T30"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "step",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F013",
+      "name": "HPT efficiency degradation",
+      "component_id": "CMP-013",
+      "category": "physical",
+      "mode": "progressive",
+      "effects": {
+        "T48": 7,
+        "T50": 5,
+        "Wf": 4
+      },
+      "task_id": "TASK-013",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F013",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "T48",
+      "secondary_effects": [
+        "T50",
+        "Wf"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "35-cycle ramp",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F014",
+      "name": "HPT flow-capacity deterioration",
+      "component_id": "CMP-013",
+      "category": "physical",
+      "mode": "progressive",
+      "effects": {
+        "P40": -5,
+        "T48": 3,
+        "Wf": 2
+      },
+      "task_id": "TASK-013",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F014",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "P40",
+      "secondary_effects": [
+        "T48",
+        "Wf"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "35-cycle ramp",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F015",
+      "name": "HPT cooling effectiveness deterioration",
+      "component_id": "CMP-014",
+      "category": "physical",
+      "mode": "progressive",
+      "effects": {
+        "T48": 9,
+        "bleed_temperature": 20,
+        "Wf": 2
+      },
+      "task_id": "TASK-014",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F015",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "T48",
+      "secondary_effects": [
+        "bleed_temperature",
+        "Wf"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "35-cycle ramp",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F016",
+      "name": "HPT tip-clearance deterioration",
+      "component_id": "CMP-013",
+      "category": "physical",
+      "mode": "progressive",
+      "effects": {
+        "T48": 7,
+        "P40": -4,
+        "Wf": 4
+      },
+      "task_id": "TASK-013",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F016",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "T48",
+      "secondary_effects": [
+        "P40",
+        "Wf"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "35-cycle ramp",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F017",
+      "name": "LPT efficiency degradation",
+      "component_id": "CMP-015",
+      "category": "physical",
+      "mode": "progressive",
+      "effects": {
+        "T50": 7,
+        "Nf": -4,
+        "Wf": 4
+      },
+      "task_id": "TASK-015",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F017",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "T50",
+      "secondary_effects": [
+        "Nf",
+        "Wf"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "35-cycle ramp",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F018",
+      "name": "LPT flow-capacity deterioration",
+      "component_id": "CMP-015",
+      "category": "physical",
+      "mode": "progressive",
+      "effects": {
+        "P50": -6,
+        "T50": 4,
+        "Nf": -2
+      },
+      "task_id": "TASK-015",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F018",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "P50",
+      "secondary_effects": [
+        "T50",
+        "Nf"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "35-cycle ramp",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F019",
+      "name": "LPT tip-clearance deterioration",
+      "component_id": "CMP-015",
+      "category": "physical",
+      "mode": "progressive",
+      "effects": {
+        "T50": 6,
+        "Nf": -5,
+        "P50": -3
+      },
+      "task_id": "TASK-015",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F019",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "T50",
+      "secondary_effects": [
+        "Nf",
+        "P50"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "35-cycle ramp",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F020",
+      "name": "Fuel injector maldistribution",
+      "component_id": "CMP-011",
+      "category": "physical",
+      "mode": "abrupt",
+      "effects": {
+        "T48": 6,
+        "core_vibration": 0.4,
+        "Wf": 3
+      },
+      "task_id": "TASK-011",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F020",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "T48",
+      "secondary_effects": [
+        "core_vibration",
+        "Wf"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "step",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F021",
+      "name": "Combustion efficiency deterioration",
+      "component_id": "CMP-010",
+      "category": "physical",
+      "mode": "progressive",
+      "effects": {
+        "T50": 6,
+        "Wf": 7,
+        "fuel_pressure": -4
+      },
+      "task_id": "TASK-010",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F021",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "T50",
+      "secondary_effects": [
+        "Wf",
+        "fuel_pressure"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "35-cycle ramp",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F022",
+      "name": "Combustor thermal nonuniformity",
+      "component_id": "CMP-010",
+      "category": "physical",
+      "mode": "abrupt",
+      "effects": {
+        "T48": 8,
+        "bearing_temperature": 5,
+        "core_vibration": 0.25
+      },
+      "task_id": "TASK-010",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F022",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "T48",
+      "secondary_effects": [
+        "bearing_temperature",
+        "core_vibration"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "step",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F023",
+      "name": "Fuel filter restriction",
+      "component_id": "CMP-029",
+      "category": "physical",
+      "mode": "progressive",
+      "effects": {
+        "fuel_filter_dp": 15,
+        "fuel_pressure": -22,
+        "Wf": -2
+      },
+      "task_id": "TASK-029",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F023",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "fuel_filter_dp",
+      "secondary_effects": [
+        "fuel_pressure",
+        "Wf"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "35-cycle ramp",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F024",
+      "name": "Fuel pump degradation",
+      "component_id": "CMP-027",
+      "category": "physical",
+      "mode": "progressive",
+      "effects": {
+        "fuel_pressure": -35,
+        "Wf": -4,
+        "fuel_feedback": -0.12
+      },
+      "task_id": "TASK-027",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F024",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "fuel_pressure",
+      "secondary_effects": [
+        "Wf",
+        "fuel_feedback"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "35-cycle ramp",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F025",
+      "name": "Fuel metering actuator bias",
+      "component_id": "CMP-028",
+      "category": "physical",
+      "mode": "abrupt",
+      "effects": {
+        "fuel_feedback": 0.2,
+        "Wf": 6,
+        "T50": 4
+      },
+      "task_id": "TASK-028",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F025",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "fuel_feedback",
+      "secondary_effects": [
+        "Wf",
+        "T50"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "step",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F026",
+      "name": "Fuel metering response degradation",
+      "component_id": "CMP-028",
+      "category": "physical",
+      "mode": "intermittent",
+      "effects": {
+        "fuel_feedback": -0.16,
+        "Wf": -4,
+        "fuel_pressure": -8
+      },
+      "task_id": "TASK-028",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F026",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "fuel_feedback",
+      "secondary_effects": [
+        "Wf",
+        "fuel_pressure"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "three-cycle intermittent gating",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F027",
+      "name": "Oil filter restriction",
+      "component_id": "CMP-019",
+      "category": "physical",
+      "mode": "progressive",
+      "effects": {
+        "oil_filter_dp": 12,
+        "oil_supply": -0.32,
+        "oil_pressure": -12
+      },
+      "task_id": "TASK-019",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F027",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "oil_filter_dp",
+      "secondary_effects": [
+        "oil_supply",
+        "oil_pressure"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "35-cycle ramp",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F028",
+      "name": "Oil pump degradation",
+      "component_id": "CMP-018",
+      "category": "physical",
+      "mode": "progressive",
+      "effects": {
+        "oil_pressure": -24,
+        "oil_supply": -0.4,
+        "oil_temperature": 8
+      },
+      "task_id": "TASK-018",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F028",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "oil_pressure",
+      "secondary_effects": [
+        "oil_supply",
+        "oil_temperature"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "35-cycle ramp",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F029",
+      "name": "External oil leakage",
+      "component_id": "CMP-017",
+      "category": "physical",
+      "mode": "progressive",
+      "effects": {
+        "oil_quantity": -35,
+        "oil_pressure": -8,
+        "oil_supply": -0.2
+      },
+      "task_id": "TASK-017",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F029",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "oil_quantity",
+      "secondary_effects": [
+        "oil_pressure",
+        "oil_supply"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "35-cycle ramp",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F030",
+      "name": "Internal oil leakage",
+      "component_id": "CMP-025",
+      "category": "physical",
+      "mode": "progressive",
+      "effects": {
+        "oil_quantity": -20,
+        "oil_pressure": -16,
+        "oil_temperature": 7
+      },
+      "task_id": "TASK-025",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F030",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "oil_quantity",
+      "secondary_effects": [
+        "oil_pressure",
+        "oil_temperature"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "35-cycle ramp",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F031",
+      "name": "Oil cooler effectiveness deterioration",
+      "component_id": "CMP-020",
+      "category": "physical",
+      "mode": "progressive",
+      "effects": {
+        "oil_temperature": 28,
+        "bearing_temperature": 10,
+        "oil_pressure": -4
+      },
+      "task_id": "TASK-020",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F031",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "oil_temperature",
+      "secondary_effects": [
+        "bearing_temperature",
+        "oil_pressure"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "35-cycle ramp",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F032",
+      "name": "Oil scavenge restriction",
+      "component_id": "CMP-021",
+      "category": "physical",
+      "mode": "progressive",
+      "effects": {
+        "oil_scavenge": -0.5,
+        "oil_temperature": 18,
+        "oil_quantity": -8
+      },
+      "task_id": "TASK-021",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F032",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "oil_scavenge",
+      "secondary_effects": [
+        "oil_temperature",
+        "oil_quantity"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "35-cycle ramp",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F033",
+      "name": "Oil pressure regulating valve fault",
+      "component_id": "CMP-022",
+      "category": "physical",
+      "mode": "abrupt",
+      "effects": {
+        "oil_pressure": -24,
+        "oil_supply": -0.2,
+        "oil_temperature": 5
+      },
+      "task_id": "TASK-022",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F033",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "oil_pressure",
+      "secondary_effects": [
+        "oil_supply",
+        "oil_temperature"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "step",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F034",
+      "name": "Bearing wear",
+      "component_id": "CMP-023",
+      "category": "physical",
+      "mode": "progressive",
+      "effects": {
+        "core_vibration": 1.0,
+        "bearing_temperature": 18,
+        "oil_temperature": 8
+      },
+      "task_id": "TASK-023",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F034",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "core_vibration",
+      "secondary_effects": [
+        "bearing_temperature",
+        "oil_temperature"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "35-cycle ramp",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F035",
+      "name": "Bearing lubrication deterioration",
+      "component_id": "CMP-023",
+      "category": "physical",
+      "mode": "progressive",
+      "effects": {
+        "oil_supply": -0.28,
+        "bearing_temperature": 24,
+        "core_vibration": 0.6
+      },
+      "task_id": "TASK-023",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F035",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "oil_supply",
+      "secondary_effects": [
+        "bearing_temperature",
+        "core_vibration"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "35-cycle ramp",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F036",
+      "name": "Bearing friction increase",
+      "component_id": "CMP-023",
+      "category": "physical",
+      "mode": "progressive",
+      "effects": {
+        "bearing_temperature": 28,
+        "core_vibration": 0.7,
+        "oil_temperature": 12
+      },
+      "task_id": "TASK-023",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F036",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "bearing_temperature",
+      "secondary_effects": [
+        "core_vibration",
+        "oil_temperature"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "35-cycle ramp",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F037",
+      "name": "Shaft misalignment",
+      "component_id": "CMP-024",
+      "category": "physical",
+      "mode": "abrupt",
+      "effects": {
+        "core_vibration": 1.2,
+        "fan_vibration": 0.35,
+        "bearing_temperature": 12
+      },
+      "task_id": "TASK-024",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F037",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "core_vibration",
+      "secondary_effects": [
+        "fan_vibration",
+        "bearing_temperature"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "step",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F038",
+      "name": "Accessory gearbox degradation",
+      "component_id": "CMP-026",
+      "category": "physical",
+      "mode": "progressive",
+      "effects": {
+        "core_vibration": 1.3,
+        "oil_temperature": 10,
+        "oil_filter_dp": 4
+      },
+      "task_id": "TASK-026",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F038",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "core_vibration",
+      "secondary_effects": [
+        "oil_temperature",
+        "oil_filter_dp"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "35-cycle ramp",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F039",
+      "name": "Seal leakage",
+      "component_id": "CMP-025",
+      "category": "physical",
+      "mode": "progressive",
+      "effects": {
+        "oil_quantity": -18,
+        "oil_pressure": -9,
+        "bleed_pressure": -8
+      },
+      "task_id": "TASK-025",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F039",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "oil_quantity",
+      "secondary_effects": [
+        "oil_pressure",
+        "bleed_pressure"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "35-cycle ramp",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F040",
+      "name": "Bleed valve leakage",
+      "component_id": "CMP-031",
+      "category": "physical",
+      "mode": "abrupt",
+      "effects": {
+        "bleed_pressure": -22,
+        "bleed_feedback": 8,
+        "Ps30": -3
+      },
+      "task_id": "TASK-031",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F040",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "bleed_pressure",
+      "secondary_effects": [
+        "bleed_feedback",
+        "Ps30"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "step",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F041",
+      "name": "Bleed valve positioning fault",
+      "component_id": "CMP-031",
+      "category": "physical",
+      "mode": "abrupt",
+      "effects": {
+        "bleed_feedback": -22,
+        "bleed_pressure": -16,
+        "T30": 3
+      },
+      "task_id": "TASK-031",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F041",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "bleed_feedback",
+      "secondary_effects": [
+        "bleed_pressure",
+        "T30"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "step",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F042",
+      "name": "Bleed duct leakage",
+      "component_id": "CMP-032",
+      "category": "physical",
+      "mode": "abrupt",
+      "effects": {
+        "bleed_pressure": -30,
+        "bleed_temperature": -12,
+        "Ps30": -2
+      },
+      "task_id": "TASK-032",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F042",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "bleed_pressure",
+      "secondary_effects": [
+        "bleed_temperature",
+        "Ps30"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "step",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F043",
+      "name": "Actuator response degradation",
+      "component_id": "CMP-035",
+      "category": "physical",
+      "mode": "intermittent",
+      "effects": {
+        "actuator_feedback": -24,
+        "Ps30": -3,
+        "T30": 2
+      },
+      "task_id": "TASK-035",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F043",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "actuator_feedback",
+      "secondary_effects": [
+        "Ps30",
+        "T30"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "three-cycle intermittent gating",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F044",
+      "name": "Control feedback bias",
+      "component_id": "CMP-036",
+      "category": "physical",
+      "mode": "abrupt",
+      "effects": {
+        "actuator_feedback": 18,
+        "Nf": -3,
+        "Wf": 3
+      },
+      "task_id": "TASK-036",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F044",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "actuator_feedback",
+      "secondary_effects": [
+        "Nf",
+        "Wf"
+      ],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "step",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F045",
+      "name": "Temperature sensor bias",
+      "component_id": "CMP-038",
+      "category": "instrumentation",
+      "mode": "abrupt",
+      "effects": {
+        "T30": 10
+      },
+      "task_id": "TASK-038",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F045",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "T30",
+      "secondary_effects": [],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "step",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F046",
+      "name": "Pressure sensor drift",
+      "component_id": "CMP-037",
+      "category": "instrumentation",
+      "mode": "progressive",
+      "effects": {
+        "Ps30": -10
+      },
+      "task_id": "TASK-037",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F046",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "Ps30",
+      "secondary_effects": [],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "35-cycle ramp",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F047",
+      "name": "Rotational speed measurement bias",
+      "component_id": "CMP-039",
+      "category": "instrumentation",
+      "mode": "abrupt",
+      "effects": {
+        "Nc": 10
+      },
+      "task_id": "TASK-039",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F047",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "Nc",
+      "secondary_effects": [],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "step",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F048",
+      "name": "Intermittent sensor dropout",
+      "component_id": "CMP-038",
+      "category": "instrumentation",
+      "mode": "intermittent",
+      "effects": {
+        "T30": 0
+      },
+      "task_id": "TASK-038",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F048",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "T30",
+      "secondary_effects": [],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "three-cycle intermittent gating",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F049",
+      "name": "Sensor stuck-value fault",
+      "component_id": "CMP-037",
+      "category": "instrumentation",
+      "mode": "abrupt",
+      "effects": {
+        "P24": 0
+      },
+      "task_id": "TASK-037",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F049",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "P24",
+      "secondary_effects": [],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "step",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    },
+    {
+      "id": "F050",
+      "name": "Vibration sensor bias",
+      "component_id": "CMP-040",
+      "category": "instrumentation",
+      "mode": "abrupt",
+      "effects": {
+        "fan_vibration": 1.4
+      },
+      "task_id": "TASK-040",
+      "initiating_condition": "scenario-specific onset cycle",
+      "latent_state": "severity of F050",
+      "severity_range": [
+        0.0,
+        1.0
+      ],
+      "primary_effect": "fan_vibration",
+      "secondary_effects": [],
+      "operating_dependency": "0.6 + 0.4 * normalized demand for physical faults",
+      "progression": "step",
+      "maintenance_response": "remaining fraction by outcome, with gradual recurrence",
+      "interaction": "bounded additive physical effects, with delayed oil-to-bearing propagation",
+      "observability": "illustrative observable effects overlap between multiple mechanisms",
+      "assumption": "Phenomenological demonstration coefficient, not a certified limit."
+    }
+  ]
+}

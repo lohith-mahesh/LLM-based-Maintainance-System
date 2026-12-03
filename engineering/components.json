@@ -1,0 +1,262 @@
+{
+  "schema_version": "0.1.0",
+  "status": "initial_catalogue",
+  "systems": [
+    {
+      "id": "SYS-001",
+      "name": "Air Intake",
+      "components": [
+        {
+          "id": "CMP-001",
+          "name": "Inlet."
+        },
+        {
+          "id": "CMP-002",
+          "name": "Inlet duct."
+        }
+      ]
+    },
+    {
+      "id": "SYS-002",
+      "name": "Fan",
+      "components": [
+        {
+          "id": "CMP-003",
+          "name": "Fan blades."
+        },
+        {
+          "id": "CMP-004",
+          "name": "Fan rotor."
+        },
+        {
+          "id": "CMP-005",
+          "name": "Bypass duct."
+        }
+      ]
+    },
+    {
+      "id": "SYS-003",
+      "name": "Low-Pressure Compressor",
+      "components": [
+        {
+          "id": "CMP-006",
+          "name": "LPC stages."
+        },
+        {
+          "id": "CMP-007",
+          "name": "Booster."
+        }
+      ]
+    },
+    {
+      "id": "SYS-004",
+      "name": "High-Pressure Compressor",
+      "components": [
+        {
+          "id": "CMP-008",
+          "name": "HPC stages."
+        },
+        {
+          "id": "CMP-009",
+          "name": "Variable stator vanes."
+        }
+      ]
+    },
+    {
+      "id": "SYS-005",
+      "name": "Combustion",
+      "components": [
+        {
+          "id": "CMP-010",
+          "name": "Combustion chamber."
+        },
+        {
+          "id": "CMP-011",
+          "name": "Fuel injectors."
+        },
+        {
+          "id": "CMP-012",
+          "name": "Igniters."
+        }
+      ]
+    },
+    {
+      "id": "SYS-006",
+      "name": "High-Pressure Turbine",
+      "components": [
+        {
+          "id": "CMP-013",
+          "name": "HPT stages."
+        },
+        {
+          "id": "CMP-014",
+          "name": "Cooling passages."
+        }
+      ]
+    },
+    {
+      "id": "SYS-007",
+      "name": "Low-Pressure Turbine",
+      "components": [
+        {
+          "id": "CMP-015",
+          "name": "LPT stages."
+        },
+        {
+          "id": "CMP-016",
+          "name": "Rotor."
+        }
+      ]
+    },
+    {
+      "id": "SYS-008",
+      "name": "Lubrication",
+      "components": [
+        {
+          "id": "CMP-017",
+          "name": "Oil tank."
+        },
+        {
+          "id": "CMP-018",
+          "name": "Oil supply pumps."
+        },
+        {
+          "id": "CMP-019",
+          "name": "Oil filters."
+        },
+        {
+          "id": "CMP-020",
+          "name": "Oil cooler."
+        },
+        {
+          "id": "CMP-021",
+          "name": "Scavenge system."
+        },
+        {
+          "id": "CMP-022",
+          "name": "Pressure regulation."
+        }
+      ]
+    },
+    {
+      "id": "SYS-009",
+      "name": "Mechanical",
+      "components": [
+        {
+          "id": "CMP-023",
+          "name": "Bearings."
+        },
+        {
+          "id": "CMP-024",
+          "name": "Shafts."
+        },
+        {
+          "id": "CMP-025",
+          "name": "Seals."
+        },
+        {
+          "id": "CMP-026",
+          "name": "Accessory gearbox."
+        }
+      ]
+    },
+    {
+      "id": "SYS-010",
+      "name": "Fuel",
+      "components": [
+        {
+          "id": "CMP-027",
+          "name": "Fuel pump."
+        },
+        {
+          "id": "CMP-028",
+          "name": "Fuel metering unit."
+        },
+        {
+          "id": "CMP-029",
+          "name": "Fuel filters."
+        },
+        {
+          "id": "CMP-030",
+          "name": "Fuel delivery system."
+        }
+      ]
+    },
+    {
+      "id": "SYS-011",
+      "name": "Pneumatic",
+      "components": [
+        {
+          "id": "CMP-031",
+          "name": "Bleed valves."
+        },
+        {
+          "id": "CMP-032",
+          "name": "Bleed ducts."
+        },
+        {
+          "id": "CMP-033",
+          "name": "Cooling air systems."
+        }
+      ]
+    },
+    {
+      "id": "SYS-012",
+      "name": "Control",
+      "components": [
+        {
+          "id": "CMP-034",
+          "name": "FADEC."
+        },
+        {
+          "id": "CMP-035",
+          "name": "Actuators."
+        },
+        {
+          "id": "CMP-036",
+          "name": "Control feedback."
+        }
+      ]
+    },
+    {
+      "id": "SYS-013",
+      "name": "Instrumentation",
+      "components": [
+        {
+          "id": "CMP-037",
+          "name": "Pressure sensors."
+        },
+        {
+          "id": "CMP-038",
+          "name": "Temperature sensors."
+        },
+        {
+          "id": "CMP-039",
+          "name": "Rotational speed sensors."
+        },
+        {
+          "id": "CMP-040",
+          "name": "Vibration sensors."
+        },
+        {
+          "id": "CMP-041",
+          "name": "Position sensors."
+        }
+      ]
+    },
+    {
+      "id": "SYS-014",
+      "name": "Exhaust",
+      "components": [
+        {
+          "id": "CMP-042",
+          "name": "Exhaust duct."
+        },
+        {
+          "id": "CMP-043",
+          "name": "Nozzle."
+        }
+      ]
+    }
+  ]
+}

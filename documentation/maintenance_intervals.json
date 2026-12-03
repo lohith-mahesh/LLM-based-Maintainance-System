@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "intervals": [
+    {
+      "id": "INT-79-001",
+      "condition": "Oil pressure mean standardized residual at or below -2 in each of two completed comparable flights, with oil supply mean standardized residual at or below -1 in both flights. Each flight must have 24 timestamp-validated samples and validated sensor identity.",
+      "required_observations": [
+        "z_oil_pressure",
+        "z_oil_supply",
+        "two completed flights",
+        "reference_ood false"
+      ],
+      "exclusions": [
+        "missing readings",
+        "out-of-domain reference",
+        "known invalid sensor"
+      ],
+      "component_id": "CMP-018",
+      "value": 2,
+      "units": "represented flight cycles",
+      "task_id": "TASK-018",
+      "section_id": "OLR-79-002",
+      "revision": "A",
+      "synthetic": true
+    },
+    {
+      "id": "INT-77-001",
+      "condition": "T30 missing fraction at least 25 percent in each of two completed flights, each with 24 timestamp-validated samples and validated sensor identity. Validated identity does not imply the missing observations were present.",
+      "required_observations": [
+        "T30 missing fraction",
+        "two completed flights",
+        "sample counts"
+      ],
+      "exclusions": [
+        "unavailable flight data",
+        "unverified sample timestamps"
+      ],
+      "component_id": "CMP-038",
+      "value": 1,
+      "units": "represented flight cycles",
+      "task_id": "TASK-038",
+      "section_id": "OLR-77-002",
+      "revision": "A",
+      "synthetic": true
+    },
+    {
+      "id": "INT-76-001",
+      "condition": "Mean absolute actuator command-feedback difference at least 15 percentage points in each of two completed comparable flights, each with 24 timestamp-validated samples and validated sensor identity.",
+      "required_observations": [
+        "actuator_command",
+        "actuator_feedback",
+        "two completed flights",
+        "reference_ood false"
+      ],
+      "exclusions": [
+        "missing command or feedback",
+        "known invalid position measurement",
+        "out-of-domain reference"
+      ],
+      "component_id": "CMP-035",
+      "value": 2,
+      "units": "represented flight cycles",
+      "task_id": "TASK-035",
+      "section_id": "OLR-76-002",
+      "revision": "A",
+      "synthetic": true
+    }
+  ]
+}

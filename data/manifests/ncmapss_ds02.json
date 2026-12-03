@@ -1,0 +1,12 @@
+{
+  "schema_version": "0.1.0",
+  "dataset": "N-CMAPSS_DS02-006",
+  "source_type": "independent Hugging Face mirror",
+  "source_url": "https://huggingface.co/datasets/NovaBenya/N-CMAPSS_DS02-006.h5/resolve/6bb6434f071ccc2c7006660941b59a5d699cc634/N-CMAPSS_DS02-006.h5",
+  "source_revision": "6bb6434f071ccc2c7006660941b59a5d699cc634",
+  "size_bytes": 2450472504,
+  "sha256": "47971a68b239ecb756833218a95d68ded6eb7e63ee84e86671c8b188de1ca765",
+  "checksum_provenance": "Hugging Face mirror x-linked-etag; independently checked after download",
+  "download_date_utc": "2026-12-03",
+  "caveats": "Mirror provenance and equivalence to NASA original have not been independently established. Licensing and redistribution terms remain to be confirmed."
+}

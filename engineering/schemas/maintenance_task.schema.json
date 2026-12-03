@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:engine:maintenance_task:1.0",
+  "title": "maintenance_task",
+  "type": "object",
+  "required": [
+    "id",
+    "component_id",
+    "name",
+    "intervention",
+    "applicability"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "component_id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "intervention": {
+      "type": "string"
+    },
+    "applicability": {
+      "type": "string"
+    }
+  }
+}

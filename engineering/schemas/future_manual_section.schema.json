@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:engine:future:manual_section:1.0",
+  "title": "manual_section",
+  "type": "object",
+  "required": [
+    "document_id",
+    "section_id",
+    "revision",
+    "applicability",
+    "content",
+    "cross_references"
+  ],
+  "properties": {
+    "document_id": {},
+    "section_id": {},
+    "revision": {},
+    "applicability": {},
+    "content": {},
+    "cross_references": {
+      "type": "array",
+      "items": {}
+    }
+  },
+  "x-status": "provisional interface; functionality not yet implemented"
+}

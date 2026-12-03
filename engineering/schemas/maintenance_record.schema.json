@@ -1,0 +1,133 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:engine:maintenance_record:1.0",
+  "title": "maintenance_record",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "record_id",
+    "aircraft_id",
+    "engine_id",
+    "cycle",
+    "timestamp",
+    "component_id",
+    "task_id",
+    "reason",
+    "findings",
+    "action",
+    "outcome",
+    "status",
+    "provenance",
+    "narrative_version",
+    "observed_flight_id",
+    "related_record_id"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "record_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "aircraft_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "engine_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "cycle": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "timestamp": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time",
+      "description": "UTC. Parquet stores timezone-naive values interpreted as UTC."
+    },
+    "component_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "task_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "reason": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "findings": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "action": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "outcome": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "status": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "provenance": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "narrative_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "observed_flight_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "related_record_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "additionalProperties": false,
+  "x-storage": "Parquet; numerical NaN values require conversion to null before JSON serialization."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:engine:future:citation:1.0",
+  "title": "citation",
+  "type": "object",
+  "required": [
+    "evidence_id",
+    "source_type",
+    "source_location",
+    "supported_claim"
+  ],
+  "properties": {
+    "evidence_id": {},
+    "source_type": {},
+    "source_location": {},
+    "supported_claim": {}
+  },
+  "x-status": "provisional interface; functionality not yet implemented"
+}

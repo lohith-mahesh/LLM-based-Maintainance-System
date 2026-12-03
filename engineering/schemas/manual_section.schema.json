@@ -1,0 +1,195 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:engine:manual-section:1.0",
+  "title": "Synthetic technical section revision",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "document_id",
+    "section_id",
+    "family",
+    "title",
+    "ata_chapter",
+    "revision",
+    "issue_date",
+    "effective_date",
+    "superseded_by",
+    "status",
+    "applicability",
+    "component_ids",
+    "subsystem_ids",
+    "sensor_ids",
+    "sensor_names",
+    "fault_ids",
+    "task_ids",
+    "related_section_ids",
+    "keywords",
+    "concepts",
+    "source_ids",
+    "provenance",
+    "synthetic",
+    "path",
+    "content",
+    "sha256"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "document_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "section_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "family": {
+      "enum": [
+        "SDM",
+        "EMM",
+        "FIM",
+        "EPR",
+        "OLR",
+        "ISR",
+        "SB",
+        "DER"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "ata_chapter": {
+      "type": "string"
+    },
+    "revision": {
+      "type": "string",
+      "pattern": "^[A-Z]+$"
+    },
+    "issue_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "effective_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "superseded_by": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "status": {
+      "enum": [
+        "active",
+        "superseded"
+      ]
+    },
+    "applicability": {
+      "type": "object",
+      "required": [
+        "engine_model",
+        "configuration"
+      ],
+      "properties": {
+        "engine_model": {
+          "const": "generic-high-bypass-twin-spool"
+        },
+        "configuration": {
+          "const": "all"
+        }
+      }
+    },
+    "component_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "subsystem_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "sensor_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "sensor_names": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "fault_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "task_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "related_section_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "keywords": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "concepts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "provenance": {
+      "type": "string"
+    },
+    "synthetic": {
+      "const": true
+    },
+    "path": {
+      "type": "string",
+      "pattern": "^manuals/"
+    },
+    "content": {
+      "type": "string",
+      "minLength": 200
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    }
+  },
+  "additionalProperties": false
+}

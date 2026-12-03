@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:engine:future:diagnostic_event:1.0",
+  "title": "diagnostic_event",
+  "type": "object",
+  "required": [
+    "event_id",
+    "engine_id",
+    "flight_id",
+    "rule_id",
+    "trigger_time",
+    "observed_evidence",
+    "category",
+    "tier",
+    "status"
+  ],
+  "properties": {
+    "event_id": {},
+    "engine_id": {},
+    "flight_id": {},
+    "rule_id": {},
+    "trigger_time": {},
+    "observed_evidence": {},
+    "category": {},
+    "tier": {},
+    "status": {}
+  },
+  "x-status": "provisional interface; functionality not yet implemented"
+}

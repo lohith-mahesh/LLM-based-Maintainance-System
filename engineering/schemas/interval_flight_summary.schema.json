@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:engine:interval-flight-summary:1.0",
+  "type": "object",
+  "required": [
+    "flight_id",
+    "completed_at",
+    "sample_count",
+    "timestamps_valid",
+    "sensors_valid"
+  ],
+  "properties": {
+    "flight_id": {
+      "type": "string"
+    },
+    "completed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "sample_count": {
+      "const": 24
+    },
+    "timestamps_valid": {
+      "const": true
+    },
+    "sensors_valid": {
+      "const": true
+    },
+    "reference_ood": {
+      "type": "boolean"
+    },
+    "comparable": {
+      "type": "boolean"
+    },
+    "mean_z_oil_pressure": {
+      "type": "number"
+    },
+    "mean_z_oil_supply": {
+      "type": "number"
+    },
+    "t30_missing_fraction": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "mean_abs_actuator_difference": {
+      "type": "number",
+      "minimum": 0
+    }
+  },
+  "additionalProperties": false,
+  "description": "Sensor validity means correct channel identity and data-quality checks, not that missing observations exist. Required values vary by interval."
+}

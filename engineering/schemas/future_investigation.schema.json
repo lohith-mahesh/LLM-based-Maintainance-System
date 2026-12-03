@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:engine:future:investigation:1.0",
+  "title": "investigation",
+  "type": "object",
+  "required": [
+    "investigation_id",
+    "incident_id",
+    "assessment",
+    "hypotheses",
+    "supporting_evidence",
+    "contradictory_evidence",
+    "missing_evidence",
+    "recommendations",
+    "uncertainties",
+    "citations"
+  ],
+  "properties": {
+    "investigation_id": {},
+    "incident_id": {},
+    "assessment": {},
+    "hypotheses": {
+      "type": "array",
+      "items": {}
+    },
+    "supporting_evidence": {
+      "type": "array",
+      "items": {}
+    },
+    "contradictory_evidence": {
+      "type": "array",
+      "items": {}
+    },
+    "missing_evidence": {
+      "type": "array",
+      "items": {}
+    },
+    "recommendations": {
+      "type": "array",
+      "items": {}
+    },
+    "uncertainties": {
+      "type": "array",
+      "items": {}
+    },
+    "citations": {
+      "type": "array",
+      "items": {}
+    }
+  },
+  "x-status": "provisional interface; functionality not yet implemented"
+}

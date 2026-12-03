@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:engine:evaluation_fault_state:1.0",
+  "title": "evaluation_fault_state",
+  "type": "object",
+  "required": [
+    "engine_id",
+    "cycle",
+    "fault_id",
+    "severity",
+    "onset_cycle",
+    "intervention_cycle",
+    "remaining_fraction"
+  ],
+  "properties": {
+    "engine_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "cycle": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "fault_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "severity": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "onset_cycle": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "intervention_cycle": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "remaining_fraction": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    }
+  },
+  "additionalProperties": false,
+  "x-storage": "Parquet; numerical NaN values require conversion to null before JSON serialization."
+}

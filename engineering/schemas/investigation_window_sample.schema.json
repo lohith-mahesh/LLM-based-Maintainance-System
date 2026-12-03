@@ -1,0 +1,359 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:engine:investigation_window_sample:1.0",
+  "title": "investigation_window_sample",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "window_id",
+    "engine_id",
+    "flight_id",
+    "timestamp",
+    "sample_interval_seconds",
+    "provenance",
+    "op_alt",
+    "op_Mach",
+    "op_TRA",
+    "op_T2",
+    "measured_T24",
+    "measured_T30",
+    "measured_T48",
+    "measured_T50",
+    "measured_P15",
+    "measured_P2",
+    "measured_P21",
+    "measured_P24",
+    "measured_Ps30",
+    "measured_P40",
+    "measured_P50",
+    "measured_Nf",
+    "measured_Nc",
+    "measured_Wf",
+    "measured_oil_pressure",
+    "measured_oil_temperature",
+    "measured_oil_quantity",
+    "measured_oil_filter_dp",
+    "measured_oil_supply",
+    "measured_oil_scavenge",
+    "measured_fuel_pressure",
+    "measured_fuel_filter_dp",
+    "measured_fuel_command",
+    "measured_fuel_feedback",
+    "measured_fan_vibration",
+    "measured_core_vibration",
+    "measured_bearing_temperature",
+    "measured_bleed_pressure",
+    "measured_bleed_temperature",
+    "measured_bleed_command",
+    "measured_bleed_feedback",
+    "measured_actuator_command",
+    "measured_actuator_feedback"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "window_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "engine_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "flight_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "timestamp": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time",
+      "description": "UTC. Parquet stores timezone-naive values interpreted as UTC."
+    },
+    "sample_interval_seconds": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "provenance": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "op_alt": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "op_Mach": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "op_TRA": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "op_T2": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_T24": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_T30": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_T48": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_T50": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_P15": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_P2": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_P21": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_P24": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_Ps30": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_P40": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_P50": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_Nf": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_Nc": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_Wf": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_oil_pressure": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_oil_temperature": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_oil_quantity": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_oil_filter_dp": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_oil_supply": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_oil_scavenge": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_fuel_pressure": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_fuel_filter_dp": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_fuel_command": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_fuel_feedback": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_fan_vibration": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_core_vibration": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_bearing_temperature": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_bleed_pressure": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_bleed_temperature": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_bleed_command": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_bleed_feedback": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_actuator_command": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    },
+    "measured_actuator_feedback": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Parquet floating point; NaN represents missing or undefined values."
+    }
+  },
+  "additionalProperties": false,
+  "x-storage": "Parquet; numerical NaN values require conversion to null before JSON serialization."
+}

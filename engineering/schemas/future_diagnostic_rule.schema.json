@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:engine:future:diagnostic_rule:1.0",
+  "title": "diagnostic_rule",
+  "type": "object",
+  "required": [
+    "rule_id",
+    "rule_version",
+    "mathematical_condition",
+    "required_signals",
+    "applicability",
+    "threshold",
+    "persistence",
+    "category",
+    "tier",
+    "manual_references"
+  ],
+  "properties": {
+    "rule_id": {},
+    "rule_version": {},
+    "mathematical_condition": {},
+    "required_signals": {
+      "type": "array",
+      "items": {}
+    },
+    "applicability": {},
+    "threshold": {},
+    "persistence": {},
+    "category": {},
+    "tier": {},
+    "manual_references": {
+      "type": "array",
+      "items": {}
+    }
+  },
+  "x-status": "provisional interface; functionality not yet implemented"
+}

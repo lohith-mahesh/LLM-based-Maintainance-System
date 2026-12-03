@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:engine:flight:1.0",
+  "title": "flight",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "flight_id",
+    "aircraft_id",
+    "cycle",
+    "start_time",
+    "end_time",
+    "sampling_interval_seconds",
+    "provenance"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "flight_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "aircraft_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "cycle": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "start_time": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time",
+      "description": "UTC. Parquet stores timezone-naive values interpreted as UTC."
+    },
+    "end_time": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time",
+      "description": "UTC. Parquet stores timezone-naive values interpreted as UTC."
+    },
+    "sampling_interval_seconds": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "provenance": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "additionalProperties": false,
+  "x-storage": "Parquet; numerical NaN values require conversion to null before JSON serialization."
+}

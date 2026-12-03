@@ -1,0 +1,582 @@
+{
+  "schema_version": "1.0",
+  "items": [
+    {
+      "id": "SEN-001",
+      "name": "alt",
+      "units": "native units unverified",
+      "component_id": null,
+      "provenance": "transformed NASA operating profile",
+      "normalization": false,
+      "sampling_seconds": 300,
+      "bounds": "source reference support, not a certified operating limit",
+      "noise": "no added noise in the shared resampled operating profile",
+      "missing": "no channel-specific dropout is modeled"
+    },
+    {
+      "id": "SEN-002",
+      "name": "Mach",
+      "units": "native units unverified",
+      "component_id": null,
+      "provenance": "transformed NASA operating profile",
+      "normalization": false,
+      "sampling_seconds": 300,
+      "bounds": "source reference support, not a certified operating limit",
+      "noise": "no added noise in the shared resampled operating profile",
+      "missing": "no channel-specific dropout is modeled"
+    },
+    {
+      "id": "SEN-003",
+      "name": "TRA",
+      "units": "native units unverified",
+      "component_id": null,
+      "provenance": "transformed NASA operating profile",
+      "normalization": false,
+      "sampling_seconds": 300,
+      "bounds": "source reference support, not a certified operating limit",
+      "noise": "no added noise in the shared resampled operating profile",
+      "missing": "no channel-specific dropout is modeled"
+    },
+    {
+      "id": "SEN-004",
+      "name": "T2",
+      "units": "native units unverified",
+      "component_id": "CMP-001",
+      "provenance": "transformed NASA operating profile",
+      "normalization": false,
+      "sampling_seconds": 300,
+      "bounds": "source reference support, not a certified operating limit",
+      "noise": "no added noise in the shared resampled operating profile",
+      "missing": "no channel-specific dropout is modeled"
+    },
+    {
+      "id": "SEN-005",
+      "name": "T24",
+      "units": "native units unverified",
+      "component_id": "CMP-006",
+      "provenance": "NASA-informed model output",
+      "normalization": true,
+      "sampling_seconds": 300,
+      "bounds": "source reference support, not a certified operating limit",
+      "noise": "correlated residual noise for measurements",
+      "missing": "no channel-specific dropout is modeled"
+    },
+    {
+      "id": "SEN-006",
+      "name": "T30",
+      "units": "native units unverified",
+      "component_id": "CMP-008",
+      "provenance": "NASA-informed model output",
+      "normalization": true,
+      "sampling_seconds": 300,
+      "bounds": "source reference support, not a certified operating limit",
+      "noise": "correlated residual noise for measurements",
+      "missing": "simulated T30 dropout is represented by NaN"
+    },
+    {
+      "id": "SEN-007",
+      "name": "T48",
+      "units": "native units unverified",
+      "component_id": "CMP-013",
+      "provenance": "NASA-informed model output",
+      "normalization": true,
+      "sampling_seconds": 300,
+      "bounds": "source reference support, not a certified operating limit",
+      "noise": "correlated residual noise for measurements",
+      "missing": "no channel-specific dropout is modeled"
+    },
+    {
+      "id": "SEN-008",
+      "name": "T50",
+      "units": "native units unverified",
+      "component_id": "CMP-015",
+      "provenance": "NASA-informed model output",
+      "normalization": true,
+      "sampling_seconds": 300,
+      "bounds": "source reference support, not a certified operating limit",
+      "noise": "correlated residual noise for measurements",
+      "missing": "no channel-specific dropout is modeled"
+    },
+    {
+      "id": "SEN-009",
+      "name": "P15",
+      "units": "native units unverified",
+      "component_id": "CMP-005",
+      "provenance": "NASA-informed model output",
+      "normalization": true,
+      "sampling_seconds": 300,
+      "bounds": "source reference support, not a certified operating limit",
+      "noise": "correlated residual noise for measurements",
+      "missing": "no channel-specific dropout is modeled"
+    },
+    {
+      "id": "SEN-010",
+      "name": "P2",
+      "units": "native units unverified",
+      "component_id": "CMP-001",
+      "provenance": "NASA-informed model output",
+      "normalization": true,
+      "sampling_seconds": 300,
+      "bounds": "source reference support, not a certified operating limit",
+      "noise": "correlated residual noise for measurements",
+      "missing": "no channel-specific dropout is modeled"
+    },
+    {
+      "id": "SEN-011",
+      "name": "P21",
+      "units": "native units unverified",
+      "component_id": "CMP-006",
+      "provenance": "NASA-informed model output",
+      "normalization": true,
+      "sampling_seconds": 300,
+      "bounds": "source reference support, not a certified operating limit",
+      "noise": "correlated residual noise for measurements",
+      "missing": "no channel-specific dropout is modeled"
+    },
+    {
+      "id": "SEN-012",
+      "name": "P24",
+      "units": "native units unverified",
+      "component_id": "CMP-006",
+      "provenance": "NASA-informed model output",
+      "normalization": true,
+      "sampling_seconds": 300,
+      "bounds": "source reference support, not a certified operating limit",
+      "noise": "correlated residual noise for measurements",
+      "missing": "no channel-specific dropout is modeled"
+    },
+    {
+      "id": "SEN-013",
+      "name": "Ps30",
+      "units": "native units unverified",
+      "component_id": "CMP-008",
+      "provenance": "NASA-informed model output",
+      "normalization": true,
+      "sampling_seconds": 300,
+      "bounds": "source reference support, not a certified operating limit",
+      "noise": "correlated residual noise for measurements",
+      "missing": "no channel-specific dropout is modeled"
+    },
+    {
+      "id": "SEN-014",
+      "name": "P40",
+      "units": "native units unverified",
+      "component_id": "CMP-010",
+      "provenance": "NASA-informed model output",
+      "normalization": true,
+      "sampling_seconds": 300,
+      "bounds": "source reference support, not a certified operating limit",
+      "noise": "correlated residual noise for measurements",
+      "missing": "no channel-specific dropout is modeled"
+    },
+    {
+      "id": "SEN-015",
+      "name": "P50",
+      "units": "native units unverified",
+      "component_id": "CMP-015",
+      "provenance": "NASA-informed model output",
+      "normalization": true,
+      "sampling_seconds": 300,
+      "bounds": "source reference support, not a certified operating limit",
+      "noise": "correlated residual noise for measurements",
+      "missing": "no channel-specific dropout is modeled"
+    },
+    {
+      "id": "SEN-016",
+      "name": "Nf",
+      "units": "native units unverified",
+      "component_id": "CMP-004",
+      "provenance": "NASA-informed model output",
+      "normalization": true,
+      "sampling_seconds": 300,
+      "bounds": "source reference support, not a certified operating limit",
+      "noise": "correlated residual noise for measurements",
+      "missing": "no channel-specific dropout is modeled"
+    },
+    {
+      "id": "SEN-017",
+      "name": "Nc",
+      "units": "native units unverified",
+      "component_id": "CMP-024",
+      "provenance": "NASA-informed model output",
+      "normalization": true,
+      "sampling_seconds": 300,
+      "bounds": "source reference support, not a certified operating limit",
+      "noise": "correlated residual noise for measurements",
+      "missing": "no channel-specific dropout is modeled"
+    },
+    {
+      "id": "SEN-018",
+      "name": "Wf",
+      "units": "native units unverified",
+      "component_id": "CMP-030",
+      "provenance": "NASA-informed model output",
+      "normalization": true,
+      "sampling_seconds": 300,
+      "bounds": "source reference support, not a certified operating limit",
+      "noise": "correlated residual noise for measurements",
+      "missing": "no channel-specific dropout is modeled"
+    },
+    {
+      "id": "SEN-019",
+      "name": "oil_pressure",
+      "units": "psi",
+      "component_id": "CMP-017",
+      "provenance": "synthetic",
+      "normalization": true,
+      "bounds": [
+        20.0,
+        110.0
+      ],
+      "load_baseline": [
+        65.0,
+        12.0
+      ],
+      "sampling_seconds": 300,
+      "noise": "independent gaussian 0.01 plus shared load response",
+      "missing": "no channel-specific dropout is modeled"
+    },
+    {
+      "id": "SEN-020",
+      "name": "oil_temperature",
+      "units": "degC",
+      "component_id": "CMP-017",
+      "provenance": "synthetic",
+      "normalization": true,
+      "bounds": [
+        35.0,
+        180.0
+      ],
+      "load_baseline": [
+        85.0,
+        14.0
+      ],
+      "sampling_seconds": 300,
+      "noise": "independent gaussian 0.01 plus shared load response",
+      "missing": "no channel-specific dropout is modeled"
+    },
+    {
+      "id": "SEN-021",
+      "name": "oil_quantity",
+      "units": "percent",
+      "component_id": "CMP-017",
+      "provenance": "synthetic",
+      "normalization": true,
+      "bounds": [
+        0.0,
+        100.0
+      ],
+      "load_baseline": [
+        82.0,
+        0.0
+      ],
+      "sampling_seconds": 300,
+      "noise": "independent gaussian 0.01 plus shared load response",
+      "missing": "no channel-specific dropout is modeled"
+    },
+    {
+      "id": "SEN-022",
+      "name": "oil_filter_dp",
+      "units": "psi",
+      "component_id": "CMP-017",
+      "provenance": "synthetic",
+      "normalization": true,
+      "bounds": [
+        0.0,
+        35.0
+      ],
+      "load_baseline": [
+        3.0,
+        1.0
+      ],
+      "sampling_seconds": 300,
+      "noise": "independent gaussian 0.01 plus shared load response",
+      "missing": "no channel-specific dropout is modeled"
+    },
+    {
+      "id": "SEN-023",
+      "name": "oil_supply",
+      "units": "relative",
+      "component_id": "CMP-017",
+      "provenance": "synthetic",
+      "normalization": true,
+      "bounds": [
+        0.05,
+        1.5
+      ],
+      "load_baseline": [
+        1.0,
+        0.12
+      ],
+      "sampling_seconds": 300,
+      "noise": "independent gaussian 0.01 plus shared load response",
+      "missing": "no channel-specific dropout is modeled"
+    },
+    {
+      "id": "SEN-024",
+      "name": "oil_scavenge",
+      "units": "relative",
+      "component_id": "CMP-017",
+      "provenance": "synthetic",
+      "normalization": true,
+      "bounds": [
+        0.05,
+        1.5
+      ],
+      "load_baseline": [
+        1.0,
+        0.08
+      ],
+      "sampling_seconds": 300,
+      "noise": "independent gaussian 0.01 plus shared load response",
+      "missing": "no channel-specific dropout is modeled"
+    },
+    {
+      "id": "SEN-025",
+      "name": "fuel_pressure",
+      "units": "psi",
+      "component_id": "CMP-030",
+      "provenance": "synthetic",
+      "normalization": true,
+      "bounds": [
+        10.0,
+        260.0
+      ],
+      "load_baseline": [
+        120.0,
+        45.0
+      ],
+      "sampling_seconds": 300,
+      "noise": "independent gaussian 0.01 plus shared load response",
+      "missing": "no channel-specific dropout is modeled"
+    },
+    {
+      "id": "SEN-026",
+      "name": "fuel_filter_dp",
+      "units": "psi",
+      "component_id": "CMP-030",
+      "provenance": "synthetic",
+      "normalization": true,
+      "bounds": [
+        0.0,
+        45.0
+      ],
+      "load_baseline": [
+        4.0,
+        2.0
+      ],
+      "sampling_seconds": 300,
+      "noise": "independent gaussian 0.01 plus shared load response",
+      "missing": "no channel-specific dropout is modeled"
+    },
+    {
+      "id": "SEN-027",
+      "name": "fuel_command",
+      "units": "relative",
+      "component_id": "CMP-030",
+      "provenance": "synthetic",
+      "normalization": true,
+      "bounds": [
+        0.0,
+        1.5
+      ],
+      "load_baseline": [
+        0.3,
+        0.7
+      ],
+      "sampling_seconds": 300,
+      "noise": "independent gaussian 0.01 plus shared load response",
+      "missing": "no channel-specific dropout is modeled"
+    },
+    {
+      "id": "SEN-028",
+      "name": "fuel_feedback",
+      "units": "relative",
+      "component_id": "CMP-030",
+      "provenance": "synthetic",
+      "normalization": true,
+      "bounds": [
+        0.0,
+        1.5
+      ],
+      "load_baseline": [
+        0.3,
+        0.7
+      ],
+      "sampling_seconds": 300,
+      "noise": "independent gaussian 0.01 plus shared load response",
+      "missing": "no channel-specific dropout is modeled"
+    },
+    {
+      "id": "SEN-029",
+      "name": "fan_vibration",
+      "units": "relative",
+      "component_id": "CMP-004",
+      "provenance": "synthetic",
+      "normalization": true,
+      "bounds": [
+        0.0,
+        5.0
+      ],
+      "load_baseline": [
+        0.25,
+        0.35
+      ],
+      "sampling_seconds": 300,
+      "noise": "independent gaussian 0.01 plus shared load response",
+      "missing": "no channel-specific dropout is modeled"
+    },
+    {
+      "id": "SEN-030",
+      "name": "core_vibration",
+      "units": "relative",
+      "component_id": "CMP-023",
+      "provenance": "synthetic",
+      "normalization": true,
+      "bounds": [
+        0.0,
+        5.0
+      ],
+      "load_baseline": [
+        0.25,
+        0.4
+      ],
+      "sampling_seconds": 300,
+      "noise": "independent gaussian 0.01 plus shared load response",
+      "missing": "no channel-specific dropout is modeled"
+    },
+    {
+      "id": "SEN-031",
+      "name": "bearing_temperature",
+      "units": "degC",
+      "component_id": "CMP-023",
+      "provenance": "synthetic",
+      "normalization": true,
+      "bounds": [
+        20.0,
+        220.0
+      ],
+      "load_baseline": [
+        65.0,
+        45.0
+      ],
+      "sampling_seconds": 300,
+      "noise": "independent gaussian 0.01 plus shared load response",
+      "missing": "no channel-specific dropout is modeled"
+    },
+    {
+      "id": "SEN-032",
+      "name": "bleed_pressure",
+      "units": "psi",
+      "component_id": "CMP-031",
+      "provenance": "synthetic",
+      "normalization": true,
+      "bounds": [
+        0.0,
+        200.0
+      ],
+      "load_baseline": [
+        30.0,
+        70.0
+      ],
+      "sampling_seconds": 300,
+      "noise": "independent gaussian 0.01 plus shared load response",
+      "missing": "no channel-specific dropout is modeled"
+    },
+    {
+      "id": "SEN-033",
+      "name": "bleed_temperature",
+      "units": "degC",
+      "component_id": "CMP-031",
+      "provenance": "synthetic",
+      "normalization": true,
+      "bounds": [
+        30.0,
+        500.0
+      ],
+      "load_baseline": [
+        180.0,
+        180.0
+      ],
+      "sampling_seconds": 300,
+      "noise": "independent gaussian 0.01 plus shared load response",
+      "missing": "no channel-specific dropout is modeled"
+    },
+    {
+      "id": "SEN-034",
+      "name": "bleed_command",
+      "units": "percent",
+      "component_id": "CMP-031",
+      "provenance": "synthetic",
+      "normalization": true,
+      "bounds": [
+        0.0,
+        100.0
+      ],
+      "load_baseline": [
+        20.0,
+        45.0
+      ],
+      "sampling_seconds": 300,
+      "noise": "independent gaussian 0.01 plus shared load response",
+      "missing": "no channel-specific dropout is modeled"
+    },
+    {
+      "id": "SEN-035",
+      "name": "bleed_feedback",
+      "units": "percent",
+      "component_id": "CMP-031",
+      "provenance": "synthetic",
+      "normalization": true,
+      "bounds": [
+        0.0,
+        100.0
+      ],
+      "load_baseline": [
+        20.0,
+        45.0
+      ],
+      "sampling_seconds": 300,
+      "noise": "independent gaussian 0.01 plus shared load response",
+      "missing": "no channel-specific dropout is modeled"
+    },
+    {
+      "id": "SEN-036",
+      "name": "actuator_command",
+      "units": "percent",
+      "component_id": "CMP-035",
+      "provenance": "synthetic",
+      "normalization": true,
+      "bounds": [
+        0.0,
+        100.0
+      ],
+      "load_baseline": [
+        10.0,
+        70.0
+      ],
+      "sampling_seconds": 300,
+      "noise": "independent gaussian 0.01 plus shared load response",
+      "missing": "no channel-specific dropout is modeled"
+    },
+    {
+      "id": "SEN-037",
+      "name": "actuator_feedback",
+      "units": "percent",
+      "component_id": "CMP-035",
+      "provenance": "synthetic",
+      "normalization": true,
+      "bounds": [
+        0.0,
+        100.0
+      ],
+      "load_baseline": [
+        10.0,
+        70.0
+      ],
+      "sampling_seconds": 300,
+      "noise": "independent gaussian 0.01 plus shared load response",
+      "missing": "no channel-specific dropout is modeled"
+    }
+  ]
+}

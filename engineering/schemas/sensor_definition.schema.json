@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:engine:sensor_definition:1.0",
+  "title": "sensor_definition",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "units",
+    "provenance",
+    "normalization",
+    "sampling_seconds"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "units": {
+      "type": "string"
+    },
+    "provenance": {
+      "type": "string"
+    },
+    "normalization": {
+      "type": "boolean"
+    },
+    "sampling_seconds": {
+      "type": "integer"
+    }
+  }
+}

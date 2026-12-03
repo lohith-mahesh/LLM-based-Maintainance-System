@@ -1,0 +1,392 @@
+{
+  "schema_version": "1.0",
+  "items": [
+    {
+      "id": "TASK-001",
+      "component_id": "CMP-001",
+      "subsystem": "Air Intake",
+      "name": "Inspect and restore Inlet",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-002",
+      "component_id": "CMP-002",
+      "subsystem": "Air Intake",
+      "name": "Inspect and restore Inlet duct",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-003",
+      "component_id": "CMP-003",
+      "subsystem": "Fan",
+      "name": "Inspect and restore Fan blades",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-004",
+      "component_id": "CMP-004",
+      "subsystem": "Fan",
+      "name": "Inspect and restore Fan rotor",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-005",
+      "component_id": "CMP-005",
+      "subsystem": "Fan",
+      "name": "Inspect and restore Bypass duct",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-006",
+      "component_id": "CMP-006",
+      "subsystem": "Low-Pressure Compressor",
+      "name": "Inspect and restore LPC stages",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-007",
+      "component_id": "CMP-007",
+      "subsystem": "Low-Pressure Compressor",
+      "name": "Inspect and restore Booster",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-008",
+      "component_id": "CMP-008",
+      "subsystem": "High-Pressure Compressor",
+      "name": "Inspect and restore HPC stages",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-009",
+      "component_id": "CMP-009",
+      "subsystem": "High-Pressure Compressor",
+      "name": "Inspect and restore Variable stator vanes",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-010",
+      "component_id": "CMP-010",
+      "subsystem": "Combustion",
+      "name": "Inspect and restore Combustion chamber",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-011",
+      "component_id": "CMP-011",
+      "subsystem": "Combustion",
+      "name": "Inspect and restore Fuel injectors",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-012",
+      "component_id": "CMP-012",
+      "subsystem": "Combustion",
+      "name": "Inspect and restore Igniters",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-013",
+      "component_id": "CMP-013",
+      "subsystem": "High-Pressure Turbine",
+      "name": "Inspect and restore HPT stages",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-014",
+      "component_id": "CMP-014",
+      "subsystem": "High-Pressure Turbine",
+      "name": "Inspect and restore Cooling passages",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-015",
+      "component_id": "CMP-015",
+      "subsystem": "Low-Pressure Turbine",
+      "name": "Inspect and restore LPT stages",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-016",
+      "component_id": "CMP-016",
+      "subsystem": "Low-Pressure Turbine",
+      "name": "Inspect and restore Rotor",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-017",
+      "component_id": "CMP-017",
+      "subsystem": "Lubrication",
+      "name": "Inspect and restore Oil tank",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-018",
+      "component_id": "CMP-018",
+      "subsystem": "Lubrication",
+      "name": "Inspect and restore Oil supply pumps",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-019",
+      "component_id": "CMP-019",
+      "subsystem": "Lubrication",
+      "name": "Inspect and restore Oil filters",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-020",
+      "component_id": "CMP-020",
+      "subsystem": "Lubrication",
+      "name": "Inspect and restore Oil cooler",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-021",
+      "component_id": "CMP-021",
+      "subsystem": "Lubrication",
+      "name": "Inspect and restore Scavenge system",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-022",
+      "component_id": "CMP-022",
+      "subsystem": "Lubrication",
+      "name": "Inspect and restore Pressure regulation",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-023",
+      "component_id": "CMP-023",
+      "subsystem": "Mechanical",
+      "name": "Inspect and restore Bearings",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-024",
+      "component_id": "CMP-024",
+      "subsystem": "Mechanical",
+      "name": "Inspect and restore Shafts",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-025",
+      "component_id": "CMP-025",
+      "subsystem": "Mechanical",
+      "name": "Inspect and restore Seals",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-026",
+      "component_id": "CMP-026",
+      "subsystem": "Mechanical",
+      "name": "Inspect and restore Accessory gearbox",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-027",
+      "component_id": "CMP-027",
+      "subsystem": "Fuel",
+      "name": "Inspect and restore Fuel pump",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-028",
+      "component_id": "CMP-028",
+      "subsystem": "Fuel",
+      "name": "Inspect and restore Fuel metering unit",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-029",
+      "component_id": "CMP-029",
+      "subsystem": "Fuel",
+      "name": "Inspect and restore Fuel filters",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-030",
+      "component_id": "CMP-030",
+      "subsystem": "Fuel",
+      "name": "Inspect and restore Fuel delivery system",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-031",
+      "component_id": "CMP-031",
+      "subsystem": "Pneumatic",
+      "name": "Inspect and restore Bleed valves",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-032",
+      "component_id": "CMP-032",
+      "subsystem": "Pneumatic",
+      "name": "Inspect and restore Bleed ducts",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-033",
+      "component_id": "CMP-033",
+      "subsystem": "Pneumatic",
+      "name": "Inspect and restore Cooling air systems",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-034",
+      "component_id": "CMP-034",
+      "subsystem": "Control",
+      "name": "Inspect and restore FADEC",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-035",
+      "component_id": "CMP-035",
+      "subsystem": "Control",
+      "name": "Inspect and restore Actuators",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-036",
+      "component_id": "CMP-036",
+      "subsystem": "Control",
+      "name": "Inspect and restore Control feedback",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-037",
+      "component_id": "CMP-037",
+      "subsystem": "Instrumentation",
+      "name": "Inspect and restore Pressure sensors",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-038",
+      "component_id": "CMP-038",
+      "subsystem": "Instrumentation",
+      "name": "Inspect and restore Temperature sensors",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-039",
+      "component_id": "CMP-039",
+      "subsystem": "Instrumentation",
+      "name": "Inspect and restore Rotational speed sensors",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-040",
+      "component_id": "CMP-040",
+      "subsystem": "Instrumentation",
+      "name": "Inspect and restore Vibration sensors",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-041",
+      "component_id": "CMP-041",
+      "subsystem": "Instrumentation",
+      "name": "Inspect and restore Position sensors",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-042",
+      "component_id": "CMP-042",
+      "subsystem": "Exhaust",
+      "name": "Inspect and restore Exhaust duct",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    },
+    {
+      "id": "TASK-043",
+      "component_id": "CMP-043",
+      "subsystem": "Exhaust",
+      "name": "Inspect and restore Nozzle",
+      "intervention": "inspection or phenomenological restoration",
+      "applicability": "generic-high-bypass-twin-spool",
+      "assumption": "Synthetic demonstration task, unsuitable for real maintenance."
+    }
+  ]
+}

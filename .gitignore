@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+data/raw/
+data/intermediate/
+data/processed/
+data/fleet/
+data/telemetry/
+data/maintenance/
+evaluation/ground_truth/
+*.part
+*.egg-info/

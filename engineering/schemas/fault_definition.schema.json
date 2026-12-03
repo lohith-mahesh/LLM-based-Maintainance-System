@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:engine:fault_definition:1.0",
+  "title": "fault_definition",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "component_id",
+    "category",
+    "mode",
+    "effects",
+    "task_id",
+    "assumption"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "component_id": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string"
+    },
+    "mode": {
+      "type": "string"
+    },
+    "effects": {
+      "type": "object"
+    },
+    "task_id": {
+      "type": "string"
+    },
+    "assumption": {
+      "type": "string"
+    }
+  }
+}

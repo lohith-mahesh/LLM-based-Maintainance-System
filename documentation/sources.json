@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "id": "SRC-001",
+      "title": "Turbofan Thrust",
+      "publisher": "NASA Glenn Research Center",
+      "url": "https://www.grc.nasa.gov/www/k-12/airplane/turbfan.html",
+      "scope": "General public turbofan description, terminology and basic gas-flow relationships. Does not validate synthetic coefficients."
+    },
+    {
+      "id": "SRC-002",
+      "title": "Aircraft Engine Run-to-Failure Dataset under Real Flight Conditions for Prognostics and Diagnostics",
+      "publisher": "Data, 2021, volume 6, article 5",
+      "doi": "10.3390/data6010005",
+      "url": "https://doi.org/10.3390/data6010005",
+      "scope": "N-CMAPSS dataset publication. Original file equivalence, units and licensing remain unverified in this environment."
+    },
+    {
+      "id": "SRC-003",
+      "title": "NASA Prognostics Center of Excellence Data Set Repository mirror",
+      "publisher": "PHM Society",
+      "url": "https://data.phmsociety.org/nasa/",
+      "scope": "Repository mirror identifies Turbofan Engine Degradation Simulation-2. Linked archive returned HTTP 403."
+    },
+    {
+      "id": "SRC-004",
+      "title": "Canonical simulator and engineering catalogues",
+      "publisher": "This synthetic project",
+      "path": "simulator/model.py",
+      "scope": "Implemented phenomenological effects, maintenance task identifiers and simulation assumptions."
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "status": "provisional_interfaces",
+  "entities": {
+    "manual_section": [
+      "document_id",
+      "section_id",
+      "revision",
+      "applicability",
+      "content",
+      "cross_references"
+    ],
+    "diagnostic_rule": [
+      "rule_id",
+      "rule_version",
+      "mathematical_condition",
+      "required_signals",
+      "applicability",
+      "threshold",
+      "persistence",
+      "category",
+      "tier",
+      "manual_references"
+    ],
+    "diagnostic_event": [
+      "event_id",
+      "engine_id",
+      "flight_id",
+      "rule_id",
+      "trigger_time",
+      "observed_evidence",
+      "category",
+      "tier",
+      "status"
+    ],
+    "incident": [
+      "incident_id",
+      "engine_id",
+      "diagnostic_event_ids",
+      "start_time",
+      "end_time",
+      "investigation_status"
+    ],
+    "investigation": [
+      "investigation_id",
+      "incident_id",
+      "assessment",
+      "hypotheses",
+      "supporting_evidence",
+      "contradictory_evidence",
+      "missing_evidence",
+      "recommendations",
+      "uncertainties",
+      "citations"
+    ],
+    "citation": [
+      "evidence_id",
+      "source_type",
+      "source_location",
+      "supported_claim"
+    ]
+  }
+}

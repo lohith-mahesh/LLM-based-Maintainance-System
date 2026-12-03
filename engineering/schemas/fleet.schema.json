@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:engine-diagnostic:inventory:0.1.0",
+  "title": "Synthetic fleet inventory",
+  "type": "object",
+  "required": ["aircraft", "engines"],
+  "properties": {
+    "aircraft": {
+      "type": "array", "minItems": 50, "maxItems": 50,
+      "items": {
+        "type": "object", "required": ["schema_version", "aircraft_id", "engine_ids", "provenance"],
+        "properties": {
+          "schema_version": {"const": "0.1.0"}, "aircraft_id": {"type": "string", "pattern": "^AC-[0-9]{3}$"},
+          "engine_ids": {"type": "array", "minItems": 2, "maxItems": 2, "uniqueItems": true, "items": {"type": "string", "pattern": "^ENG-[0-9]{3}$"}},
+          "provenance": {"const": "synthetic"}
+        }, "additionalProperties": false
+      }
+    },
+    "engines": {
+      "type": "array", "minItems": 100, "maxItems": 100,
+      "items": {
+        "type": "object", "required": ["schema_version", "engine_id", "aircraft_id", "installation_position", "model", "age_years", "accumulated_cycles", "provenance"],
+        "properties": {
+          "schema_version": {"const": "0.1.0"}, "engine_id": {"type": "string", "pattern": "^ENG-[0-9]{3}$"},
+          "aircraft_id": {"type": "string", "pattern": "^AC-[0-9]{3}$"},
+          "installation_position": {"enum": [1, 2]}, "model": {"const": "generic-high-bypass-twin-spool"},
+          "age_years": {"type": "number", "exclusiveMinimum": 0}, "accumulated_cycles": {"type": "integer", "minimum": 1},
+          "provenance": {"const": "synthetic"}
+        }, "additionalProperties": false
+      }
+    }
+  }, "additionalProperties": false
+}

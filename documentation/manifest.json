@@ -1,0 +1,1074 @@
+{
+  "document_count": 15,
+  "documents": {
+    "DER-ENG-001": [
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/DER/DER-77-001__A.md",
+        "revision": "A",
+        "section_id": "DER-77-001",
+        "sha256": "20b46697d45c6166ffc2a1a386b471851d407df73596b4b757208b69f2e8345f"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/DER/DER-77-002__A.md",
+        "revision": "A",
+        "section_id": "DER-77-002",
+        "sha256": "ca215c9cecff0af6847c7f51dee62f962c58de9a818aa60b17712852f2d18dfb"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/DER/DER-77-003__A.md",
+        "revision": "A",
+        "section_id": "DER-77-003",
+        "sha256": "aac8044f99a6d87ba154202e714121312e5146f95cc7dd8cc5a44644df7839e1"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/DER/DER-77-004__A.md",
+        "revision": "A",
+        "section_id": "DER-77-004",
+        "sha256": "37282a9c4ba4460cb726a022b83d45a7a5be2a0108dc9096bc79ccd46e3ddf46"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/DER/DER-77-005__A.md",
+        "revision": "A",
+        "section_id": "DER-77-005",
+        "sha256": "1282adda1d20f8362b191cbf1fc041db07297f8c672a6f6ae40f8c4802f54b04"
+      },
+      {
+        "effective_date": "2022-07-01",
+        "path": "manuals/DER/DER-77-003__B.md",
+        "revision": "B",
+        "section_id": "DER-77-003",
+        "sha256": "a36c235ee273255d8f104d394f17e6585bbee02e32586813b4dc31b70fbd5d90"
+      }
+    ],
+    "EMM-ENG-001": [
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-71-001__A.md",
+        "revision": "A",
+        "section_id": "EMM-71-001",
+        "sha256": "c521554b3b605a2273c419125ac7486a5cf4c189c50f1bdbbebac5d40f99188f"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-71-002__A.md",
+        "revision": "A",
+        "section_id": "EMM-71-002",
+        "sha256": "7371d6c8befa75c6cd92cac8e3e4a7c94e1136c1278d39a2ab1d39e75fde9911"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-72-003__A.md",
+        "revision": "A",
+        "section_id": "EMM-72-003",
+        "sha256": "908cc2c79ec4dc339c7b7e0e75d2bc2746117569698481506a1d00bfc3109ce5"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-72-004__A.md",
+        "revision": "A",
+        "section_id": "EMM-72-004",
+        "sha256": "61ac52d7636b3a17096afd1f18ca076a4a35fac23a359453f8fcbda06b381a98"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-72-005__A.md",
+        "revision": "A",
+        "section_id": "EMM-72-005",
+        "sha256": "9a9cf51f6936556f6c2799340b218ed64ce9d70a460618577b8bffa9d074249e"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-72-006__A.md",
+        "revision": "A",
+        "section_id": "EMM-72-006",
+        "sha256": "91fb7c2cfac1cf6a5435ae2a60386f42497682962785efeb65409d515aeecec9"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-72-007__A.md",
+        "revision": "A",
+        "section_id": "EMM-72-007",
+        "sha256": "cc76b64a344072db321b420b899d2932eed71836748e5490a7067c825e50e1d8"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-72-008__A.md",
+        "revision": "A",
+        "section_id": "EMM-72-008",
+        "sha256": "a72cd6819a8745509eef844154a4e6303d458efa0d7c6d6f74824807021eff48"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-72-009__A.md",
+        "revision": "A",
+        "section_id": "EMM-72-009",
+        "sha256": "3df11be67ac1a4a60aad13d50c005c2f992cbaeb2a495ab674a2ae47d5a87736"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-72-010__A.md",
+        "revision": "A",
+        "section_id": "EMM-72-010",
+        "sha256": "18d612edb29edb931515ded6a21112c59920cef123396dc74c0ea5a061b540dc"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-72-011__A.md",
+        "revision": "A",
+        "section_id": "EMM-72-011",
+        "sha256": "1720ec925c63fdf4e3fcd17ba20ac17b052ae51422129fb3196b243a70a8a007"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-74-012__A.md",
+        "revision": "A",
+        "section_id": "EMM-74-012",
+        "sha256": "e0cced0b86f86e4aca34ad5147ea0f7f9b6b693408aae53c83d81e4a4c6d5d34"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-72-013__A.md",
+        "revision": "A",
+        "section_id": "EMM-72-013",
+        "sha256": "fff49af039e00fc361d74b671a279ca5572f4f36a891ff95c38aaff4c5f53e84"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-72-014__A.md",
+        "revision": "A",
+        "section_id": "EMM-72-014",
+        "sha256": "f4bb9c3d38b01a48bfa4686a8385e573629dd416e63fa66e3e6a5bdbad5f8feb"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-72-015__A.md",
+        "revision": "A",
+        "section_id": "EMM-72-015",
+        "sha256": "a65db7fb416b5c7806366a9a9488155d55d0aed141f650fd99f36166d63a4a09"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-72-016__A.md",
+        "revision": "A",
+        "section_id": "EMM-72-016",
+        "sha256": "3cd16d7a7974c7348ae38b3f71a782ca738986af98d23bbadc9f6293e4c5f5f5"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-79-017__A.md",
+        "revision": "A",
+        "section_id": "EMM-79-017",
+        "sha256": "dea6808ebdadd99a4c6dc05ed01758b4019470ee622e2c1b3929300ca33f677f"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-79-018__A.md",
+        "revision": "A",
+        "section_id": "EMM-79-018",
+        "sha256": "038634f79ca5c27430e949c7e06695047ebc9ff2d8cfce47aa69b6654c53afdd"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-79-019__A.md",
+        "revision": "A",
+        "section_id": "EMM-79-019",
+        "sha256": "6bf3cd22346976186c27e9145d8c6b01ed4caff97cc3c36583af5008cd1a14fd"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-79-020__A.md",
+        "revision": "A",
+        "section_id": "EMM-79-020",
+        "sha256": "48db27d650ca8674051d7e0648c6d17f4b618dbcb2bb50698d91f36bb0371bc0"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-79-021__A.md",
+        "revision": "A",
+        "section_id": "EMM-79-021",
+        "sha256": "ae709a7c41ce1f785bb0e401642ba86ad4ab99415c2a8e6f85ae80eb55d9e173"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-79-022__A.md",
+        "revision": "A",
+        "section_id": "EMM-79-022",
+        "sha256": "bb934dc826ab07aa5ae1c780c520fd43db0693f7d84d9c7a3e3303f6eae875c1"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-72-023__A.md",
+        "revision": "A",
+        "section_id": "EMM-72-023",
+        "sha256": "d32b8972e9979ff6fbe49f030c34130ffeaea39be3d7024fbdea9c258d2ca255"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-72-024__A.md",
+        "revision": "A",
+        "section_id": "EMM-72-024",
+        "sha256": "748280796dfaaf8ae8c5b463aa48fdaf14ad38fc39be8da866c3caf93ddd6e2d"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-72-025__A.md",
+        "revision": "A",
+        "section_id": "EMM-72-025",
+        "sha256": "91f519e520b401ac97a687b6ea136d251e8e290a77e1405be26dfcb4c4d54788"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-72-026__A.md",
+        "revision": "A",
+        "section_id": "EMM-72-026",
+        "sha256": "d0a633893fb5c6d9005279a417b0b862c6d5487584fdb0a2b6ca151f8f1d0589"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-73-027__A.md",
+        "revision": "A",
+        "section_id": "EMM-73-027",
+        "sha256": "b8dde89b1a5a2e0208beb6d7020962de478c64599eabf4d44cc54ae8eac688df"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-73-028__A.md",
+        "revision": "A",
+        "section_id": "EMM-73-028",
+        "sha256": "15db6eb0e5e03a908b1b5abc4c01a5a38f3c85a6386a4171a212af83c5210834"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-73-029__A.md",
+        "revision": "A",
+        "section_id": "EMM-73-029",
+        "sha256": "010f5329de4b15e4afc398a67212b527935e44da9f2e99dfae3856fc7a1366ed"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-73-030__A.md",
+        "revision": "A",
+        "section_id": "EMM-73-030",
+        "sha256": "73d87872b64ddc5086b26a9b22dde8b4f0c44ccb1b4f37ce6ddd3fabfc3a3b0c"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-75-031__A.md",
+        "revision": "A",
+        "section_id": "EMM-75-031",
+        "sha256": "1f47f1915d151757595a5b085a928fdd7ce5a7e580e727b181758ce5312e8058"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-75-032__A.md",
+        "revision": "A",
+        "section_id": "EMM-75-032",
+        "sha256": "365999340b2d403cfec276a898c62aa07590554b037fcc21b7db5fc0ef940569"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-75-033__A.md",
+        "revision": "A",
+        "section_id": "EMM-75-033",
+        "sha256": "f39733b4c48f29bdd32b3cbd150917b3a706af3259538acfce955480b2fb6b86"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-76-034__A.md",
+        "revision": "A",
+        "section_id": "EMM-76-034",
+        "sha256": "16c5441eb07ec1dc569045670aa560cb1d0cf9d0064c6da186a46b0f9bef2d88"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-76-035__A.md",
+        "revision": "A",
+        "section_id": "EMM-76-035",
+        "sha256": "f091adb128ffdfb53debb9118569c8e95658113c189dbbc93f10079def322b5c"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-76-036__A.md",
+        "revision": "A",
+        "section_id": "EMM-76-036",
+        "sha256": "d6f01a6ef07518ef6d8d6345f5419c60717bd2c3977a2eeca1df31e2d5986655"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-77-037__A.md",
+        "revision": "A",
+        "section_id": "EMM-77-037",
+        "sha256": "233ecbeb7662a16e3d50ca76919e3c13cfe5a5b46e657037bb4cc7ec45a126b4"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-77-038__A.md",
+        "revision": "A",
+        "section_id": "EMM-77-038",
+        "sha256": "14be055fa209bf8ac417d97571097150a4be61050e0bfcf9bf49134e9772ce70"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-77-039__A.md",
+        "revision": "A",
+        "section_id": "EMM-77-039",
+        "sha256": "0ca51e79e5c957c0763dcf4322fa2bcd4bfe1784752a59f4323e7ac680bda43f"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-77-040__A.md",
+        "revision": "A",
+        "section_id": "EMM-77-040",
+        "sha256": "a89971acde92139d899ad4642e27693d10197205308c225dabb3ce7b5b93e63b"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-77-041__A.md",
+        "revision": "A",
+        "section_id": "EMM-77-041",
+        "sha256": "147c6c3796639d40a18498afd0b504ffa56a11c118014b38d0c39fbebbe50c37"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-78-042__A.md",
+        "revision": "A",
+        "section_id": "EMM-78-042",
+        "sha256": "494369df6697949c079ec9b2c2693540cca7c0ca6ac567e7d784eee8c6e623b7"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EMM/EMM-78-043__A.md",
+        "revision": "A",
+        "section_id": "EMM-78-043",
+        "sha256": "2298440bc8c3c8b3954c4bb659bc982a0a8bbc5565883ae9bb1991ab5c583c3f"
+      }
+    ],
+    "EPR-ENG-001": [
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EPR/EPR-72-001__A.md",
+        "revision": "A",
+        "section_id": "EPR-72-001",
+        "sha256": "799cee5109d9fbaa176e8d8edbe2fbea87d45c57c22466b655553b9c20834141"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EPR/EPR-77-002__A.md",
+        "revision": "A",
+        "section_id": "EPR-77-002",
+        "sha256": "1bc6a8eee4a6b6ec2e2bf2e2c842deea596df2fcce4a1b75c1175733bd559734"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EPR/EPR-77-003__A.md",
+        "revision": "A",
+        "section_id": "EPR-77-003",
+        "sha256": "34b770013737f553fdd426dc4a0a2fd7391754e9dbf57c39a7a30e8488145915"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/EPR/EPR-77-004__A.md",
+        "revision": "A",
+        "section_id": "EPR-77-004",
+        "sha256": "ff61119b4d852240964b700954cc9d0f8561356321d55fe75776198c7c274216"
+      }
+    ],
+    "FIM-ENG-001": [
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/FIM/FIM-77-001__A.md",
+        "revision": "A",
+        "section_id": "FIM-77-001",
+        "sha256": "ff0f3ad482705f03b3e406c7d45794ba4dc8f4dfa6064157eacdf6a2748a6bcf"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/FIM/FIM-77-002__A.md",
+        "revision": "A",
+        "section_id": "FIM-77-002",
+        "sha256": "ccd55ce9274ac55ce5c42770ce2cb6a015744ff0b84ce2cb0058a7ede7632fc3"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/FIM/FIM-77-003__A.md",
+        "revision": "A",
+        "section_id": "FIM-77-003",
+        "sha256": "2f41fe62f2ade09895ed3a33f1f1f96bbf53c60fa9475483b051bc21218cf218"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/FIM/FIM-77-004__A.md",
+        "revision": "A",
+        "section_id": "FIM-77-004",
+        "sha256": "0cb987cc976df74ae49d5467d1e6aa24531c2b93e612085ee123a4c6d367bfcf"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/FIM/FIM-77-005__A.md",
+        "revision": "A",
+        "section_id": "FIM-77-005",
+        "sha256": "eebe510c6fa1e5e9901055deee815a19a302607de0851c8b103865fde727e192"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/FIM/FIM-77-006__A.md",
+        "revision": "A",
+        "section_id": "FIM-77-006",
+        "sha256": "1e894bfa18e109a03f1363d1b04ccc3d9e5109f95c97719465e5d82635608117"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/FIM/FIM-77-007__A.md",
+        "revision": "A",
+        "section_id": "FIM-77-007",
+        "sha256": "40f7c134873a4c8bf640b3e980bf29f3a85e6bcaaddf76ded70ec092c4ac93d2"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/FIM/FIM-77-008__A.md",
+        "revision": "A",
+        "section_id": "FIM-77-008",
+        "sha256": "953599d07cd9661f3eb9f6a37716372adfc36ff8e1b9c677133e41ea90ac188b"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/FIM/FIM-77-009__A.md",
+        "revision": "A",
+        "section_id": "FIM-77-009",
+        "sha256": "1475d6781493d14e52689a67b9ac658acb120a242b454e6f940684ff86dee709"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/FIM/FIM-77-010__A.md",
+        "revision": "A",
+        "section_id": "FIM-77-010",
+        "sha256": "68dbf3f322231627ed2487ccd14c2d9176d3639c9bc0d584312de4b6d6af6978"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/FIM/FIM-77-011__A.md",
+        "revision": "A",
+        "section_id": "FIM-77-011",
+        "sha256": "d254c2c41e1cbce680b7c1f92ba554a2bd850282744477a841a41fbf7134fd02"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/FIM/FIM-77-012__A.md",
+        "revision": "A",
+        "section_id": "FIM-77-012",
+        "sha256": "79d39b3fcc8908fcd7df7e3a05b6430c66dd19055895f91a0c7018ab2fc005de"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/FIM/FIM-77-013__A.md",
+        "revision": "A",
+        "section_id": "FIM-77-013",
+        "sha256": "c255848b98a0b872a55cb325052e6a104a70e0d052fd2d5400c3815c397616ba"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/FIM/FIM-77-014__A.md",
+        "revision": "A",
+        "section_id": "FIM-77-014",
+        "sha256": "3a044968ef0e3752b458f9e63081f744d119badaa371e26014688009ce49e7c8"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/FIM/FIM-77-015__A.md",
+        "revision": "A",
+        "section_id": "FIM-77-015",
+        "sha256": "01dc3278ae8d815132c8e4d99ef55bdebd8087075acf5c8183da8350d76479eb"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/FIM/FIM-77-016__A.md",
+        "revision": "A",
+        "section_id": "FIM-77-016",
+        "sha256": "1734a220b13a5cf92b39ffb3c6a36fcee4932906d495a4a44e64ffcdfb69de76"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/FIM/FIM-77-017__A.md",
+        "revision": "A",
+        "section_id": "FIM-77-017",
+        "sha256": "88ef21ac6bb67ad5864966e77a8da13afd01af04b40890714a75db803a4f9d45"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/FIM/FIM-77-018__A.md",
+        "revision": "A",
+        "section_id": "FIM-77-018",
+        "sha256": "60994fce35f7ad792ad592764cec6f30f1779e5032a7cfbd2bbddb70d02aeb45"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/FIM/FIM-77-019__A.md",
+        "revision": "A",
+        "section_id": "FIM-77-019",
+        "sha256": "5bbc923e132dca0c1661d634fcb158f205ca36bdb879f9756607ea532286ec79"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/FIM/FIM-77-020__A.md",
+        "revision": "A",
+        "section_id": "FIM-77-020",
+        "sha256": "d3acf4f26e6644ec0c00de644b190b0a63da35b9cee279e4268b83a5326a34ea"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/FIM/FIM-77-021__A.md",
+        "revision": "A",
+        "section_id": "FIM-77-021",
+        "sha256": "63b70c7b15f2f357105c9185ee55149279d7371ce7f3554ddb95dd1e5ddbeee1"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/FIM/FIM-77-022__A.md",
+        "revision": "A",
+        "section_id": "FIM-77-022",
+        "sha256": "9611c9d719b9a69aa2a0aee2e0c45ba83b12507c2ad8f01e2993ba327e3bf1b3"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/FIM/FIM-77-023__A.md",
+        "revision": "A",
+        "section_id": "FIM-77-023",
+        "sha256": "b49da2fe75bcfdaa06f01d0c2cee93dabc9ef350e43dec7ae8006b5dc3a8608a"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/FIM/FIM-77-024__A.md",
+        "revision": "A",
+        "section_id": "FIM-77-024",
+        "sha256": "986552945514e130e02a2899a5b9d0898c5a191b76e89b82907d901525c67a9f"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/FIM/FIM-77-025__A.md",
+        "revision": "A",
+        "section_id": "FIM-77-025",
+        "sha256": "c94e0e7dc61afa9d9aad1a3ba86ef7edbd20c47abfa93dbf5643071a2ea5cc82"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/FIM/FIM-77-026__A.md",
+        "revision": "A",
+        "section_id": "FIM-77-026",
+        "sha256": "cc3cbb809016218d3a0cd1099f410974f436ac010cb35fb6fe0ec383a93b59f7"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/FIM/FIM-77-027__A.md",
+        "revision": "A",
+        "section_id": "FIM-77-027",
+        "sha256": "775251a54f9d8560129df51c8ef20f0f8d72a054f81166f04d7a3fbf27c46066"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/FIM/FIM-77-028__A.md",
+        "revision": "A",
+        "section_id": "FIM-77-028",
+        "sha256": "bf4facd44fd80a4bd6c34ce0fc5c9bf6c50bf262c9b4a96f45596e76a3ec10f7"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/FIM/FIM-77-101__A.md",
+        "revision": "A",
+        "section_id": "FIM-77-101",
+        "sha256": "3f4052fab8693d80dddb9cc651369fbd4b977814af4ced771286c099f9ce1674"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/FIM/FIM-77-102__A.md",
+        "revision": "A",
+        "section_id": "FIM-77-102",
+        "sha256": "230284271a724a4668cff2b9cea143afef45fc704cd0410e6fffa87a3475ad76"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/FIM/FIM-72-103__A.md",
+        "revision": "A",
+        "section_id": "FIM-72-103",
+        "sha256": "3a9172a2dd43089882ab490ee25d12fc1e5a25f3d136a5e0c9ad481c047a800c"
+      }
+    ],
+    "ISR-ENG-001": [
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/ISR/ISR-77-001__A.md",
+        "revision": "A",
+        "section_id": "ISR-77-001",
+        "sha256": "23797ccfbfcd15dbf5712e75d779e69e18f2f259e8fab1ca33c9423d10159653"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/ISR/ISR-77-002__A.md",
+        "revision": "A",
+        "section_id": "ISR-77-002",
+        "sha256": "4655853de06f6f13b8558e12c91517b931b8397aad783f1faee838f8674c4092"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/ISR/ISR-77-003__A.md",
+        "revision": "A",
+        "section_id": "ISR-77-003",
+        "sha256": "2c80b9d00f2942992a0cd7b735e5ecffda2f3577d3418a551138e6079c66ae4b"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/ISR/ISR-77-004__A.md",
+        "revision": "A",
+        "section_id": "ISR-77-004",
+        "sha256": "6c5e122fa02897b21cebe65f5e1063e5c241bff7408b57b39caeb31d8736508d"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/ISR/ISR-77-005__A.md",
+        "revision": "A",
+        "section_id": "ISR-77-005",
+        "sha256": "f120ebb4a61d0aff79b38449d22caf976a608e46659292c269e8bd381db6b9b6"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/ISR/ISR-77-006__A.md",
+        "revision": "A",
+        "section_id": "ISR-77-006",
+        "sha256": "fa05c944e1bad7012f6be5b2bc9f19ea42dd0525db646bab9ae97d600731d440"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/ISR/ISR-77-007__A.md",
+        "revision": "A",
+        "section_id": "ISR-77-007",
+        "sha256": "cba950c05543d71e4d0901e0f5524a9a47ba233677ef9210acd8fbcfb7a607f3"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/ISR/ISR-77-008__A.md",
+        "revision": "A",
+        "section_id": "ISR-77-008",
+        "sha256": "39485b2db68bba4bafe3c64c843d212a6f0c69c3f9fb2de38db0c51f092f4df4"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/ISR/ISR-77-009__A.md",
+        "revision": "A",
+        "section_id": "ISR-77-009",
+        "sha256": "33ca0d6382edacc02a9a72171446baaa829a4b435bdd20f6fd8b3dbfaf944417"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/ISR/ISR-77-010__A.md",
+        "revision": "A",
+        "section_id": "ISR-77-010",
+        "sha256": "831fc7a4c6eb47ac69e3c00fe8d174fb3d36285bcdab32af7adca1d84c95e7c4"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/ISR/ISR-77-011__A.md",
+        "revision": "A",
+        "section_id": "ISR-77-011",
+        "sha256": "bf8990d934b1aaf9b73ecb125b74eb2dd83fb011665e3c7555f720149bde34a9"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/ISR/ISR-77-012__A.md",
+        "revision": "A",
+        "section_id": "ISR-77-012",
+        "sha256": "2c71c5beb033f56806c75c43874aff1b55210f4fb031f856ba2d237c61784e18"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/ISR/ISR-77-013__A.md",
+        "revision": "A",
+        "section_id": "ISR-77-013",
+        "sha256": "882b544d4d7cbb61252d36f2956d5d066936a88ee6e870baef6622da9b966b1d"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/ISR/ISR-77-014__A.md",
+        "revision": "A",
+        "section_id": "ISR-77-014",
+        "sha256": "a1fec1c1b3beac0a05d05365ab74b93595881520f00b3cd9221ab9d2409eecdb"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/ISR/ISR-77-015__A.md",
+        "revision": "A",
+        "section_id": "ISR-77-015",
+        "sha256": "45af0b018d469c3c5447ccbcfc8f039e4dc50eeb52905e902f77e14f1472f972"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/ISR/ISR-77-016__A.md",
+        "revision": "A",
+        "section_id": "ISR-77-016",
+        "sha256": "9bdd1ce274a390d26f0954224d9fc2e0eb8b1e07600ee063a5cdc750c18e30c7"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/ISR/ISR-77-017__A.md",
+        "revision": "A",
+        "section_id": "ISR-77-017",
+        "sha256": "a245b47aab3c07c3ca9ddd4c9657e257fcc34e070767d1a9b86a13f438c02e74"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/ISR/ISR-77-018__A.md",
+        "revision": "A",
+        "section_id": "ISR-77-018",
+        "sha256": "36c46d2d2154a9e492c6d67d90357613a8612b0f1722be212140134ec6a2e2d8"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/ISR/ISR-77-019__A.md",
+        "revision": "A",
+        "section_id": "ISR-77-019",
+        "sha256": "51eb8d0cd0792badf0e1127df34449957c0365026ee06961b653222713ae5eed"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/ISR/ISR-77-020__A.md",
+        "revision": "A",
+        "section_id": "ISR-77-020",
+        "sha256": "6780ff91fb5829feeb82ee4df031d19763c43620513c977cc1c6b58ec243fbaf"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/ISR/ISR-77-021__A.md",
+        "revision": "A",
+        "section_id": "ISR-77-021",
+        "sha256": "5e2d18d4b7305f3435760a00871e2634f0111dc110ea038b10b38b2c2093dfec"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/ISR/ISR-77-022__A.md",
+        "revision": "A",
+        "section_id": "ISR-77-022",
+        "sha256": "b52d83c2eb7a494b4c7d0168eed73a226ba9cb7e742d588147b984a1e93bbac1"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/ISR/ISR-77-023__A.md",
+        "revision": "A",
+        "section_id": "ISR-77-023",
+        "sha256": "c9031f59f2cb09eb1d2486be3d384fe4b7db7519bc7e258380f7241c622ddb04"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/ISR/ISR-77-024__A.md",
+        "revision": "A",
+        "section_id": "ISR-77-024",
+        "sha256": "963d97c168ea52bfbb725eadd77dc250a0235c9c2dfe9361ef16bd2e28af02ab"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/ISR/ISR-77-025__A.md",
+        "revision": "A",
+        "section_id": "ISR-77-025",
+        "sha256": "cc8a0369e4312c1b5edb1eccd21bf24e71ef166512da399690f9d9175ae23052"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/ISR/ISR-77-026__A.md",
+        "revision": "A",
+        "section_id": "ISR-77-026",
+        "sha256": "cbd16ffaac87791d5dbe93f853eec2b3284bc5315a610e8fae0eb75f0ae14726"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/ISR/ISR-77-027__A.md",
+        "revision": "A",
+        "section_id": "ISR-77-027",
+        "sha256": "b8e6b697e4e1d920316dd9c23c03cfe000f0e7a6d15cf8b91c9f233d98e55992"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/ISR/ISR-77-028__A.md",
+        "revision": "A",
+        "section_id": "ISR-77-028",
+        "sha256": "691b81f35cc5c9323dab91dc7682283ec89c94587ddb7fb4fa8760b06d5e3946"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/ISR/ISR-77-029__A.md",
+        "revision": "A",
+        "section_id": "ISR-77-029",
+        "sha256": "09e153d4599dfd6032ca1221925c3793722ebf4d08990ab2a5222c4c782d11af"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/ISR/ISR-77-030__A.md",
+        "revision": "A",
+        "section_id": "ISR-77-030",
+        "sha256": "129238e9ed903f2eb11632a3f42dcdfdedf6ed991868c7952b68d95867538b80"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/ISR/ISR-77-031__A.md",
+        "revision": "A",
+        "section_id": "ISR-77-031",
+        "sha256": "305eb2d1f8c50969fb04baa264ee30d078d09581a21b5585cac20db83364d31f"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/ISR/ISR-77-032__A.md",
+        "revision": "A",
+        "section_id": "ISR-77-032",
+        "sha256": "fa5aa3cd1651e5a380477ce70ce4b3c156a39329c9a67e5f35daef1e8454c8e2"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/ISR/ISR-77-033__A.md",
+        "revision": "A",
+        "section_id": "ISR-77-033",
+        "sha256": "f76a7a72b3b5baa06d01a16a03d4dda5dd280add7a4bf1df935f7e2d4ee41def"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/ISR/ISR-77-034__A.md",
+        "revision": "A",
+        "section_id": "ISR-77-034",
+        "sha256": "2a59aeb37935a52d7b0794a9b35dcbb854464e95dc9d23db972c3aaaca1dd088"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/ISR/ISR-77-035__A.md",
+        "revision": "A",
+        "section_id": "ISR-77-035",
+        "sha256": "ef2f114f21896a8132b7be8ebb10e26115242c4038494d76da6da9475b979b3a"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/ISR/ISR-77-036__A.md",
+        "revision": "A",
+        "section_id": "ISR-77-036",
+        "sha256": "ab95f34e8a47b585ac110df6698083eae96849c83c754fb8f301447c845bc827"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/ISR/ISR-77-037__A.md",
+        "revision": "A",
+        "section_id": "ISR-77-037",
+        "sha256": "eb644a90c5409f95c9e2813b956711dd8a29f0e5bbdce57e0cdf640b3198a84b"
+      }
+    ],
+    "OLR-ENG-001": [
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/OLR/OLR-70-001__A.md",
+        "revision": "A",
+        "section_id": "OLR-70-001",
+        "sha256": "bb3c99c7f78c0b38b07d70e845ca9996c5d42556304c6cb56f17acebda39bbdb"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/OLR/OLR-79-002__A.md",
+        "revision": "A",
+        "section_id": "OLR-79-002",
+        "sha256": "1851f87110ba5c70685fc2b07c27a1b6acaa73eb9da923a008453e628631df3d"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/OLR/OLR-77-002__A.md",
+        "revision": "A",
+        "section_id": "OLR-77-002",
+        "sha256": "8d2ab821778b98393c5ee60f01d46387b47baa578f8024d700555c9f65fa66ab"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/OLR/OLR-76-002__A.md",
+        "revision": "A",
+        "section_id": "OLR-76-002",
+        "sha256": "cab451f4e57ba2e1e0c7c4567ef07cbeb8ca2c859a2d37cd2181d9076d63dfdb"
+      }
+    ],
+    "SB-72-005": [
+      {
+        "effective_date": "2022-03-15",
+        "path": "manuals/SB/SB-72-005__A.md",
+        "revision": "A",
+        "section_id": "SB-72-005",
+        "sha256": "c678800125c6c602e159483a1acfb4b18364633a90c2341f0cb49b4e6208befc"
+      }
+    ],
+    "SB-72-007": [
+      {
+        "effective_date": "2022-04-15",
+        "path": "manuals/SB/SB-72-007__A.md",
+        "revision": "A",
+        "section_id": "SB-72-007",
+        "sha256": "2ea36425026983b9e13eeacf35069793cf28c0e3ca947a2d980eb173ff63e8bb"
+      }
+    ],
+    "SB-76-006": [
+      {
+        "effective_date": "2022-04-01",
+        "path": "manuals/SB/SB-76-006__A.md",
+        "revision": "A",
+        "section_id": "SB-76-006",
+        "sha256": "4f1270c7b173a9995b584f0221184733f8c97172b29c755f32e124311db277de"
+      }
+    ],
+    "SB-77-001": [
+      {
+        "effective_date": "2022-01-15",
+        "path": "manuals/SB/SB-77-001__A.md",
+        "revision": "A",
+        "section_id": "SB-77-001",
+        "sha256": "efa75db61994063a92bf6955ab8b08ae66b08f0ccdb028ed4332c87b9767f2d6"
+      },
+      {
+        "effective_date": "2022-09-01",
+        "path": "manuals/SB/SB-77-001__B.md",
+        "revision": "B",
+        "section_id": "SB-77-001",
+        "sha256": "af5eeb05ef3a9282bfc23a41b270e641dd321e8d75d722c8c733ba184f923a2d"
+      }
+    ],
+    "SB-77-004": [
+      {
+        "effective_date": "2022-03-01",
+        "path": "manuals/SB/SB-77-004__A.md",
+        "revision": "A",
+        "section_id": "SB-77-004",
+        "sha256": "fd8fbe93981ec781804f072ea49922363ffcba8d975bffda63438163ee71fe28"
+      }
+    ],
+    "SB-79-002": [
+      {
+        "effective_date": "2022-02-01",
+        "path": "manuals/SB/SB-79-002__A.md",
+        "revision": "A",
+        "section_id": "SB-79-002",
+        "sha256": "2cda03257d25b1c4e8f6e3764cc2501be4bfb2b83ddb1864c50060ff22565e67"
+      }
+    ],
+    "SB-79-003": [
+      {
+        "effective_date": "2022-02-15",
+        "path": "manuals/SB/SB-79-003__A.md",
+        "revision": "A",
+        "section_id": "SB-79-003",
+        "sha256": "47e371cffae2260ff28793e9371599d48f05b1d63aaa0ac07d89ee2f7ccb963c"
+      }
+    ],
+    "SB-79-008": [
+      {
+        "effective_date": "2022-05-01",
+        "path": "manuals/SB/SB-79-008__A.md",
+        "revision": "A",
+        "section_id": "SB-79-008",
+        "sha256": "a63effbf3a628ceaa083c640b08a59b63a1a10aadded77a2c3f7ed178435ba02"
+      }
+    ],
+    "SDM-ENG-001": [
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/SDM/SDM-71-001__A.md",
+        "revision": "A",
+        "section_id": "SDM-71-001",
+        "sha256": "7c49f8e9c8d28dd5308eb694f306d6216024b8d4b0e2961a3b16e012456db066"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/SDM/SDM-72-002__A.md",
+        "revision": "A",
+        "section_id": "SDM-72-002",
+        "sha256": "8f0966c36ab069987b0b32317c26b2a55fe4762397c768c9d78422af3335d708"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/SDM/SDM-72-003__A.md",
+        "revision": "A",
+        "section_id": "SDM-72-003",
+        "sha256": "1e5120777b76ede6a78c628a1c21d7c691653c36ff5b1300a8af5051332c77da"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/SDM/SDM-72-004__A.md",
+        "revision": "A",
+        "section_id": "SDM-72-004",
+        "sha256": "f687391a6b2954e3a01354e1e47ffb6b243dc442d1723c9e2f8dbd62b14305ae"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/SDM/SDM-72-005__A.md",
+        "revision": "A",
+        "section_id": "SDM-72-005",
+        "sha256": "5b06aae147b0218da8a612e0b38dc9228b5410d8c545b9ffd175e0a4772e2c77"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/SDM/SDM-72-006__A.md",
+        "revision": "A",
+        "section_id": "SDM-72-006",
+        "sha256": "ee5590c2009f7bcd9eae47fe49808a8cdb99726540d012244225534d8e2b3414"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/SDM/SDM-72-007__A.md",
+        "revision": "A",
+        "section_id": "SDM-72-007",
+        "sha256": "8308f398868c5f1fa7ad4fb62f459b032dec4c0c3fc8ae85dd1885a7b7b751c9"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/SDM/SDM-79-008__A.md",
+        "revision": "A",
+        "section_id": "SDM-79-008",
+        "sha256": "d813d6f47e211d226189da40d147dd70dcfb7466f8168f5f256bc55a418f8f42"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/SDM/SDM-72-009__A.md",
+        "revision": "A",
+        "section_id": "SDM-72-009",
+        "sha256": "2dd61f0003630c373299e12720978c42997eae4e35682017cdc887b6d074c006"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/SDM/SDM-73-010__A.md",
+        "revision": "A",
+        "section_id": "SDM-73-010",
+        "sha256": "22ccbd72945a265b8164819af0c996c4dc9bfca9ef29e139f3cffe22bc4ea4d8"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/SDM/SDM-75-011__A.md",
+        "revision": "A",
+        "section_id": "SDM-75-011",
+        "sha256": "6a8562105567ffccd91f49e2c9121506ad8ea4f6f46d67dcb0bfafa8a677af88"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/SDM/SDM-76-012__A.md",
+        "revision": "A",
+        "section_id": "SDM-76-012",
+        "sha256": "dc0177bddce4693a88ec0a3773c1b98948cb4b2953a906818057a2c081e1858e"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/SDM/SDM-77-013__A.md",
+        "revision": "A",
+        "section_id": "SDM-77-013",
+        "sha256": "8b3b7c9919ae1f6bd3a9b48e0a51f610ef06985b0c3635b7f81b65647a577120"
+      },
+      {
+        "effective_date": "2021-12-31",
+        "path": "manuals/SDM/SDM-78-014__A.md",
+        "revision": "A",
+        "section_id": "SDM-78-014",
+        "sha256": "1584587dd600cdb13439be022cd1608ef10dace44479fc7b1b57722ddd01069d"
+      }
+    ]
+  },
+  "schema_version": "1.0",
+  "section_revisions": 148,
+  "sections_sha256": "b84fec869f2a7c86deaa295b6d68b900efcf2e8f6e98b65bcd76288fc97d5e43"
+}
