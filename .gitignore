@@ -11,3 +11,6 @@ data/maintenance/
 evaluation/ground_truth/
 *.part
 *.egg-info/
+web/node_modules/
+web/dist/
+web/*.tsbuildinfo

@@ -4,7 +4,10 @@ Each aircraft's two engines share sampled operating profiles and timestamps.
 The model is synthetic and intended solely for engineering demonstration.
 """
 import json
-import resource
+try:
+    import resource
+except ImportError:  # Windows has no resource module.
+    resource = None
 import sys
 import time
 from datetime import datetime, timedelta, timezone
@@ -203,7 +206,7 @@ def main():
                 'native_operating_profiles':len(profiles),'aircraft':len(aircraft),'engines':len(engines),
                 'flights':len(flights),'telemetry_rows':len(flights)*SAMPLES*2,
                 'maintenance_records':len(maintenance),'maintenance_narrative_version':'pending', 'generation_seconds':round(time.monotonic()-started,2),
-                'peak_rss_kib':resource.getrusage(resource.RUSAGE_SELF).ru_maxrss}
+                'peak_rss_kib':resource.getrusage(resource.RUSAGE_SELF).ru_maxrss if resource else None}
     reference_record = {key: value.tolist() for key, value in reference.items()}
     reference_record.update({'version':'ncm-healthy-1', 'available_from':'2021-12-31T00:00:00Z',
         'availability_note':'Synthetic scenario assumption; reference fitted offline using external NASA development units.',

@@ -2,7 +2,10 @@
 import json
 import os
 from pathlib import Path
-import resource
+try:
+    import resource
+except ImportError:  # Windows has no resource module.
+    resource = None
 import sys
 import time
 
@@ -49,7 +52,7 @@ def main():
               'calibration_id':'CAL-SYNTHETIC-001','reference_model':'ncm-healthy-1',
               'historical_input':'fleet_v1 five-minute telemetry only',
               'feature_and_evaluation_seconds':round(evaluation_time,3),'correlation_seconds':round(correlation_time,3),
-              'total_seconds':round(time.monotonic()-start,3),'peak_rss_kib':resource.getrusage(resource.RUSAGE_SELF).ru_maxrss}
+              'total_seconds':round(time.monotonic()-start,3),'peak_rss_kib':resource.getrusage(resource.RUSAGE_SELF).ru_maxrss if resource else None}
     (output/'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
     os.rename(output,OUT)
     print(json.dumps(manifest,indent=2))

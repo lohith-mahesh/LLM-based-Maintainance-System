@@ -41,3 +41,41 @@ The fleet generator automatically enriches its maintenance records and refuses t
 The eight documentation families are stored as authored Markdown and section records under `documentation/`. `documentation_tools.retrieval.DocumentationIndex` provides FTS5 search and exact section retrieval with effective-date and applicability filtering. Build the local index using `scripts/build_document_index.py`; it is generated and ignored by Git. See `documentation/evidence_citations.md` for exact citation shapes and the synthetic interval evaluator.
 
 `FleetAccess.diagnostics()` opens the Phase 3 operational diagnostic interface. Its 100 restricted declarative rules run against historical five-minute telemetry. `diagnostics.evidence.assemble` provides bounded, cutoff-aware evidence packages and assesses the three synthetic interval conditions. An active sample event represents the latest observed unresolved condition, not proof of continuous behavior between observations. Historical episodes without observed recovery remain `historical_unresolved` rather than being described as resolved. Counterfactual ten-second windows are excluded from historical diagnostics.
+
+## Phase 4: local engineering workstation
+
+The local FastAPI/React workstation provides fleet and aircraft navigation, engine events, five-minute telemetry and completed-flight trends, maintenance records, revision-aware manuals, evidence inspection, workflow state and hosted investigations. All content and actions are synthetic and unsuitable for actual aircraft maintenance, airworthiness or operating decisions. No active event does not establish engine health. The underlying simulator is NASA-informed, not an independently validated digital twin.
+
+From the repository root, using Python 3.10+ and Node.js 20+:
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -e '.[test]'
+npm --prefix web ci
+npm --prefix web run build
+cp .env.example .env
+# Edit .env locally and set HF_TOKEN. Never commit it.
+.venv/bin/python scripts/prepare_application.py
+.venv/bin/python scripts/start_application.py
+```
+
+Open http://127.0.0.1:8000. The server binds to loopback. Live model calls need internet and Hugging Face Inference Providers access; the local dashboard and previously completed compatible caches do not. `.env` is read by the backend only. Configure `HF_MODEL` and `HF_PROVIDER` if the default `Qwen/Qwen3-Next-80B-A3B-Instruct` with `fastest` routing is unavailable. The provider chosen by automatic routing is not independently identified by this application. `/api/readiness` separately reports generated-data and inference-configuration readiness without displaying credentials; configuration alone does not guarantee provider access. `/docs` lists the actual API routes.
+
+On Windows PowerShell, equivalent commands are:
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -e ".[test]"
+npm --prefix web ci
+npm --prefix web run build
+Copy-Item .env.example .env
+# Edit .env and set HF_TOKEN locally.
+.\.venv\Scripts\python.exe scripts\prepare_application.py
+.\.venv\Scripts\python.exe scripts\start_application.py
+```
+
+The preparation script checks existing files and does not overwrite an existing fleet or diagnostic directory. If no fleet is present it downloads the pinned 2.45 GB independently hosted source, checks its recorded SHA-256 and builds the operational fleet; it builds the missing documentation index and diagnostics. Source equivalence to NASA's original file, native units and redistribution terms remain unverified. If a directory is incomplete or an index is stale, preserve and move it aside explicitly before retrying. Preparation does not require the optional independent ten-second scenario windows. For an alternative environment, synthetic `data/processed/fleet_v1` and `data/processed/diagnostics_v1` may be copied locally; rebuild the documentation index with `.venv/bin/python scripts/build_document_index.py`. Do not redistribute the source dataset without establishing the applicable rights. Local application state and genuine cached investigations reside in the ignored `data/processed/application.sqlite`; copy it only if its contents may be transferred, and preserve it together with matching evidence and application versions.
+
+The workstation calls the existing cutoff-aware evidence and citation utilities. `application/tools.py` exposes only scoped, validated read-only analysis and retrieval functions; it provides no shell, arbitrary SQL, general filesystem or network tool. The provider uses a bounded structured tool-request protocol. Outputs must pass schema and citation checks; exact numerical values are displayed from underlying evidence. Model-authored numerical prose and maintenance summaries are withheld, unsupported task suggestions are filtered, and unrelated maintenance citations are removed from hypothesis support and contradiction lists. These guardrails cannot verify every qualitative claim. An engineer must inspect the underlying records. Only the deterministic interval assessment can make an interval available, and no interval authorizes continued flight.
+
+For a browser development server, run the backend as above and `npm --prefix web run dev` in a second terminal. The Vite server proxies `/api` to port 8000. API, data and frontend verification commands and actual limitations are in [the Phase 4 acceptance report](reports/phase_acceptance/phase_04.md); the actual case walkthrough is in [the demonstration guide](documentation/demo_guide.md).

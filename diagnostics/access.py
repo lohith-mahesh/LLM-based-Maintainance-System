@@ -86,12 +86,14 @@ class DiagnosticsAccess:
         return result
 
     def events(self, engine_id, cutoff, *, category=None, tier=None, subsystem=None,
-               start=None, end=None, status=None, limit=100, offset=0):
+               start=None, end=None, status=None, rule_id=None, sort='recency', limit=100, offset=0):
         self.fleet.engine_lookup(engine_id)
         if not 1 <= limit <= 200 or offset < 0: raise ValueError('invalid pagination')
         if category and category not in ('ADVISORY','ALERT'): raise ValueError('invalid category')
         if tier is not None and tier not in (1,2,3): raise ValueError('invalid tier')
         if status and status not in ('active','resolved','historical_unresolved'): raise ValueError('invalid status')
+        if rule_id and rule_id not in self.rules: raise ValueError('invalid rule ID')
+        if sort not in ('recency','priority'): raise ValueError('invalid sort')
         moment=_utc(cutoff).replace(tzinfo=timezone.utc)
         lower=_utc(start).replace(tzinfo=timezone.utc) if start else None
         upper=_utc(end).replace(tzinfo=timezone.utc) if end else moment
@@ -104,10 +106,12 @@ class DiagnosticsAccess:
             if category and raw['category'] != category: continue
             if tier is not None and raw['tier'] != tier: continue
             if subsystem and raw['subsystem'] != subsystem: continue
+            if rule_id and raw['rule_id'] != rule_id: continue
             record=self._project(raw,cutoff,latest)
             if status and record['status'] != status: continue
             result.append(record)
         result.sort(key=lambda item:(item['trigger_time'],item['event_id']),reverse=True)
+        if sort=='priority': result.sort(key=lambda item:item['tier'])
         return {'items':result[offset:offset+limit], 'total':len(result), 'limit':limit,'offset':offset}
 
     def event(self, engine_id, event_id, cutoff):
