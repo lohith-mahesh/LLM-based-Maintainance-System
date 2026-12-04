@@ -99,6 +99,9 @@
         "window_id": {
           "type": "string",
           "pattern": "^WIN-ENG-[0-9]{3}-[0-9]{4}-[0-9]{2}$"
+        },
+        "end_inclusive": {
+          "type": "boolean"
         }
       },
       "additionalProperties": false
@@ -124,6 +127,10 @@
         },
         "rule_version": {
           "type": "string"
+        },
+        "fingerprint": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
         }
       },
       "additionalProperties": false
@@ -145,6 +152,10 @@
         },
         "event_id": {
           "type": "string"
+        },
+        "engine_id": {
+          "type": "string",
+          "pattern": "^ENG-[0-9]{3}$"
         }
       },
       "additionalProperties": false
@@ -166,6 +177,41 @@
         },
         "result_id": {
           "type": "string"
+        },
+        "engine_id": {
+          "type": "string",
+          "pattern": "^ENG-[0-9]{3}$"
+        },
+        "event_id": {
+          "type": "string",
+          "pattern": "^EVT-[0-9A-F]{20}$"
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "source_type",
+        "evidence_id",
+        "engine_id",
+        "incident_id"
+      ],
+      "properties": {
+        "source_type": {
+          "const": "incident"
+        },
+        "evidence_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "engine_id": {
+          "type": "string",
+          "pattern": "^ENG-[0-9]{3}$"
+        },
+        "incident_id": {
+          "type": "string",
+          "pattern": "^INC-[0-9A-F]{20}$"
         }
       },
       "additionalProperties": false

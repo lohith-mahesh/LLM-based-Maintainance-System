@@ -15,4 +15,4 @@ test = ["pytest>=8,<10"]
 testpaths = ["tests"]
 
 [tool.setuptools]
-packages = ["simulator", "documentation_tools"]
+packages = ["simulator", "documentation_tools", "diagnostics"]

@@ -1,0 +1,950 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:engine:diagnostic-event:1.0",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "event_id",
+    "rule_id",
+    "rule_version",
+    "rule_fingerprint",
+    "engine_id",
+    "aircraft_id",
+    "flight_id",
+    "category",
+    "tier",
+    "subsystem",
+    "scope",
+    "title",
+    "description",
+    "onset_time",
+    "trigger_time",
+    "last_qualifying_time",
+    "recovery_time",
+    "termination_time",
+    "termination_reason",
+    "flight_end_time",
+    "evidence",
+    "peak",
+    "qualifying_count",
+    "qualifying_points",
+    "thresholds",
+    "expression",
+    "reference_support",
+    "manual_sections",
+    "maintenance_tasks",
+    "provenance",
+    "synthetic",
+    "incident_id",
+    "threshold_units",
+    "persistence",
+    "recovery_criteria",
+    "data_quality_policy",
+    "occurrence_index",
+    "previous_event_id",
+    "recurrence_after_recovery",
+    "escalates_event_id",
+    "recovery_evidence"
+  ],
+  "properties": {
+    "event_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^EVT-[0-9A-F]{20}$"
+    },
+    "rule_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^DIAG-[0-9]{3}$"
+    },
+    "rule_version": {
+      "const": "1.0.0"
+    },
+    "rule_fingerprint": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "engine_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^ENG-[0-9]{3}$"
+    },
+    "aircraft_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^AC-[0-9]{3}$"
+    },
+    "flight_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^AC-[0-9]{3}-F[0-9]{4}$"
+    },
+    "subsystem": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1
+    },
+    "expression": {
+      "type": "string",
+      "minLength": 1
+    },
+    "reference_support": {
+      "type": "string",
+      "minLength": 1
+    },
+    "incident_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^INC-[0-9A-F]{20}$"
+    },
+    "schema_version": {
+      "const": "1.0"
+    },
+    "category": {
+      "enum": [
+        "ADVISORY",
+        "ALERT"
+      ]
+    },
+    "tier": {
+      "enum": [
+        1,
+        2,
+        3
+      ]
+    },
+    "scope": {
+      "enum": [
+        "sample",
+        "flight"
+      ]
+    },
+    "onset_time": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "trigger_time": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "last_qualifying_time": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "recovery_time": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "termination_time": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "termination_reason": {
+      "enum": [
+        null,
+        "observed_recovery",
+        "sampling_gap_without_recovery",
+        "flight_ended_without_recovery",
+        "last_completed_flight_without_recovery",
+        "insufficient_data"
+      ]
+    },
+    "flight_end_time": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "evidence": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "required": [
+              "timestamp",
+              "flight_id",
+              "inputs",
+              "signal_context",
+              "reference_ood"
+            ],
+            "properties": {
+              "timestamp": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "flight_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "inputs": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                }
+              },
+              "signal_context": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                }
+              },
+              "reference_ood": {
+                "type": "boolean"
+              }
+            },
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "required": [
+              "flight_id",
+              "cycle",
+              "timestamp",
+              "valid_samples",
+              "sample_count",
+              "conditions",
+              "qualifies",
+              "reference_ood_count",
+              "observations"
+            ],
+            "properties": {
+              "flight_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "cycle": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "timestamp": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "valid_samples": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "sample_count": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "conditions": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "signal",
+                    "metric",
+                    "value",
+                    "valid_samples",
+                    "condition"
+                  ],
+                  "properties": {
+                    "signal": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "metric": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "value": {
+                      "type": "number"
+                    },
+                    "valid_samples": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "condition": {
+                      "type": "boolean"
+                    },
+                    "other_range": {
+                      "type": "number"
+                    },
+                    "input_flights": {
+                      "type": "array",
+                      "minItems": 3,
+                      "maxItems": 3,
+                      "items": {
+                        "type": "object",
+                        "required": [
+                          "cycle",
+                          "trend_mean",
+                          "flight_id",
+                          "timestamp",
+                          "observations"
+                        ],
+                        "properties": {
+                          "cycle": {
+                            "type": "integer"
+                          },
+                          "trend_mean": {
+                            "type": "number"
+                          },
+                          "flight_id": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "timestamp": {
+                            "type": "string",
+                            "format": "date-time"
+                          },
+                          "observations": {
+                            "type": "array",
+                            "minItems": 1,
+                            "items": {
+                              "type": "object",
+                              "required": [
+                                "timestamp",
+                                "flight_id",
+                                "inputs",
+                                "signal_context",
+                                "reference_ood"
+                              ],
+                              "properties": {
+                                "timestamp": {
+                                  "type": "string",
+                                  "format": "date-time"
+                                },
+                                "flight_id": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "inputs": {
+                                  "type": "object",
+                                  "additionalProperties": {
+                                    "type": [
+                                      "number",
+                                      "null"
+                                    ]
+                                  }
+                                },
+                                "signal_context": {
+                                  "type": "object",
+                                  "additionalProperties": {
+                                    "type": [
+                                      "number",
+                                      "null"
+                                    ]
+                                  }
+                                },
+                                "reference_ood": {
+                                  "type": "boolean"
+                                }
+                              },
+                              "additionalProperties": false
+                            }
+                          }
+                        },
+                        "additionalProperties": false
+                      }
+                    }
+                  },
+                  "additionalProperties": false
+                }
+              },
+              "qualifies": {
+                "type": "boolean"
+              },
+              "reference_ood_count": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "trend_mean": {
+                "type": "number"
+              },
+              "observations": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "timestamp",
+                    "flight_id",
+                    "inputs",
+                    "signal_context",
+                    "reference_ood"
+                  ],
+                  "properties": {
+                    "timestamp": {
+                      "type": "string",
+                      "format": "date-time"
+                    },
+                    "flight_id": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "inputs": {
+                      "type": "object",
+                      "additionalProperties": {
+                        "type": [
+                          "number",
+                          "null"
+                        ]
+                      }
+                    },
+                    "signal_context": {
+                      "type": "object",
+                      "additionalProperties": {
+                        "type": [
+                          "number",
+                          "null"
+                        ]
+                      }
+                    },
+                    "reference_ood": {
+                      "type": "boolean"
+                    }
+                  },
+                  "additionalProperties": false
+                }
+              }
+            },
+            "additionalProperties": false
+          }
+        ]
+      }
+    },
+    "peak": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "required": [
+        "signal",
+        "value",
+        "timestamp"
+      ],
+      "properties": {
+        "signal": {
+          "type": "string",
+          "minLength": 1
+        },
+        "value": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "timestamp": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "additionalProperties": false
+    },
+    "qualifying_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "qualifying_points": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "timestamp",
+          "value",
+          "flight_id"
+        ],
+        "properties": {
+          "timestamp": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "value": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "flight_id": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "thresholds": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "metric",
+          "signal",
+          "operator",
+          "threshold"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "metric": {
+            "enum": [
+              "absolute",
+              "difference",
+              "missing_fraction",
+              "true_fraction",
+              "stuck",
+              "trend"
+            ]
+          },
+          "signal": {
+            "type": "string",
+            "pattern": "^(z_|measured_|op_|reference_ood)"
+          },
+          "other": {
+            "type": "string",
+            "pattern": "^(z_|measured_|op_)"
+          },
+          "operator": {
+            "enum": [
+              ">",
+              ">=",
+              "<",
+              "<="
+            ]
+          },
+          "threshold": {
+            "type": "number"
+          },
+          "minimum_other_range": {
+            "type": "number",
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "manual_sections": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "maintenance_tasks": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "provenance": {
+      "const": "historical_5min_telemetry"
+    },
+    "synthetic": {
+      "const": true
+    },
+    "first_flight_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^AC-[0-9]{3}-F[0-9]{4}$"
+    },
+    "last_flight_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^AC-[0-9]{3}-F[0-9]{4}$"
+    },
+    "status": {
+      "enum": [
+        "active",
+        "resolved",
+        "historical_unresolved"
+      ]
+    },
+    "as_of": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "threshold_units": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "persistence": {
+      "type": "object",
+      "required": [
+        "consecutive_samples",
+        "consecutive_flights",
+        "sample_interval_seconds",
+        "minimum_valid_samples"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "consecutive_samples": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "consecutive_flights": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "sample_interval_seconds": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 300
+        },
+        "minimum_valid_samples": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "recovery_criteria": {
+      "type": "object",
+      "required": [
+        "consecutive_valid_samples",
+        "completed_flights"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "consecutive_valid_samples": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "completed_flights": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        }
+      }
+    },
+    "data_quality_policy": {
+      "type": "string"
+    },
+    "occurrence_index": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "previous_event_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^EVT-[0-9A-F]{20}$"
+    },
+    "recurrence_after_recovery": {
+      "type": "boolean"
+    },
+    "escalates_event_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^EVT-[0-9A-F]{20}$"
+    },
+    "recovery_evidence": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "required": [
+              "timestamp",
+              "flight_id",
+              "inputs",
+              "signal_context",
+              "reference_ood"
+            ],
+            "properties": {
+              "timestamp": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "flight_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "inputs": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                }
+              },
+              "signal_context": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                }
+              },
+              "reference_ood": {
+                "type": "boolean"
+              }
+            },
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "required": [
+              "flight_id",
+              "cycle",
+              "timestamp",
+              "valid_samples",
+              "sample_count",
+              "conditions",
+              "qualifies",
+              "reference_ood_count",
+              "observations"
+            ],
+            "properties": {
+              "flight_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "cycle": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "timestamp": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "valid_samples": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "sample_count": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "conditions": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "signal",
+                    "metric",
+                    "value",
+                    "valid_samples",
+                    "condition"
+                  ],
+                  "properties": {
+                    "signal": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "metric": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "value": {
+                      "type": "number"
+                    },
+                    "valid_samples": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "condition": {
+                      "type": "boolean"
+                    },
+                    "other_range": {
+                      "type": "number"
+                    },
+                    "input_flights": {
+                      "type": "array",
+                      "minItems": 3,
+                      "maxItems": 3,
+                      "items": {
+                        "type": "object",
+                        "required": [
+                          "cycle",
+                          "trend_mean",
+                          "flight_id",
+                          "timestamp",
+                          "observations"
+                        ],
+                        "properties": {
+                          "cycle": {
+                            "type": "integer"
+                          },
+                          "trend_mean": {
+                            "type": "number"
+                          },
+                          "flight_id": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "timestamp": {
+                            "type": "string",
+                            "format": "date-time"
+                          },
+                          "observations": {
+                            "type": "array",
+                            "minItems": 1,
+                            "items": {
+                              "type": "object",
+                              "required": [
+                                "timestamp",
+                                "flight_id",
+                                "inputs",
+                                "signal_context",
+                                "reference_ood"
+                              ],
+                              "properties": {
+                                "timestamp": {
+                                  "type": "string",
+                                  "format": "date-time"
+                                },
+                                "flight_id": {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                "inputs": {
+                                  "type": "object",
+                                  "additionalProperties": {
+                                    "type": [
+                                      "number",
+                                      "null"
+                                    ]
+                                  }
+                                },
+                                "signal_context": {
+                                  "type": "object",
+                                  "additionalProperties": {
+                                    "type": [
+                                      "number",
+                                      "null"
+                                    ]
+                                  }
+                                },
+                                "reference_ood": {
+                                  "type": "boolean"
+                                }
+                              },
+                              "additionalProperties": false
+                            }
+                          }
+                        },
+                        "additionalProperties": false
+                      }
+                    }
+                  },
+                  "additionalProperties": false
+                }
+              },
+              "qualifies": {
+                "type": "boolean"
+              },
+              "reference_ood_count": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "trend_mean": {
+                "type": "number"
+              },
+              "observations": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "timestamp",
+                    "flight_id",
+                    "inputs",
+                    "signal_context",
+                    "reference_ood"
+                  ],
+                  "properties": {
+                    "timestamp": {
+                      "type": "string",
+                      "format": "date-time"
+                    },
+                    "flight_id": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "inputs": {
+                      "type": "object",
+                      "additionalProperties": {
+                        "type": [
+                          "number",
+                          "null"
+                        ]
+                      }
+                    },
+                    "signal_context": {
+                      "type": "object",
+                      "additionalProperties": {
+                        "type": [
+                          "number",
+                          "null"
+                        ]
+                      }
+                    },
+                    "reference_ood": {
+                      "type": "boolean"
+                    }
+                  },
+                  "additionalProperties": false
+                }
+              }
+            },
+            "additionalProperties": false
+          }
+        ]
+      }
+    },
+    "qualifying_observation_span_seconds": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Elapsed span between observed samples; does not establish continuous persistence."
+    },
+    "trigger_observation_span_seconds": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Elapsed span between observed samples; does not establish continuous persistence."
+    }
+  },
+  "additionalProperties": false
+}

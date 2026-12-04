@@ -1,0 +1,157 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:engine:diagnostic-incident:1.0",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "incident_id",
+    "engine_id",
+    "aircraft_id",
+    "anchor_event_id",
+    "event_ids",
+    "onset_time",
+    "first_trigger_time",
+    "latest_trigger_time",
+    "subsystems",
+    "highest_priority_tier",
+    "categories",
+    "correlation_rationale",
+    "interpretation",
+    "provenance",
+    "synthetic"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "incident_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^INC-[0-9A-F]{20}$"
+    },
+    "engine_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^ENG-[0-9]{3}$"
+    },
+    "aircraft_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^AC-[0-9]{3}$"
+    },
+    "anchor_event_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^EVT-[0-9A-F]{20}$"
+    },
+    "event_ids": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "^EVT-[0-9A-F]{20}$"
+      }
+    },
+    "onset_time": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "first_trigger_time": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "latest_trigger_time": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "subsystems": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "highest_priority_tier": {
+      "enum": [
+        1,
+        2,
+        3
+      ]
+    },
+    "categories": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "ADVISORY",
+          "ALERT"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "correlation_rationale": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "anchor_event_id",
+          "shared_signals",
+          "shared_components",
+          "trigger_separation_seconds"
+        ],
+        "properties": {
+          "anchor_event_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "shared_signals": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "shared_components": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "trigger_separation_seconds": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 7200
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "interpretation": {
+      "type": "string",
+      "minLength": 1
+    },
+    "provenance": {
+      "const": "historical_5min_telemetry"
+    },
+    "synthetic": {
+      "const": true
+    },
+    "status": {
+      "enum": [
+        "active",
+        "resolved",
+        "historical_unresolved"
+      ]
+    },
+    "as_of": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "additionalProperties": false
+}

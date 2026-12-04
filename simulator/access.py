@@ -82,7 +82,7 @@ class FleetAccess:
             return con.execute('SELECT * FROM read_parquet(?) WHERE engine_id = ? AND timestamp <= ? ORDER BY timestamp',
                                [str(self.root / 'maintenance.parquet'), engine_id, cutoff]).to_arrow_table()
 
-    def telemetry(self, engine_id, start, end, cutoff, columns):
+    def telemetry(self, engine_id, start, end, cutoff, columns, *, include_end=False):
         if self.engine_lookup(engine_id) is None:
             raise ValueError('engine not found')
         start, end, cutoff = _utc(start), _utc(end), _utc(cutoff)
@@ -93,8 +93,11 @@ class FleetAccess:
         if not columns or len(columns) > 50 or not set(columns).issubset(allowed):
             raise ValueError('unknown columns or too many columns')
         selected = ', '.join('"' + col.replace('"', '""') + '"' for col in columns)
+        if not isinstance(include_end, bool):
+            raise ValueError('include_end must be boolean')
+        end_operator = '<=' if include_end else '<'
         with duckdb.connect() as con:
-            return con.execute(f'SELECT {selected} FROM read_parquet(?) WHERE timestamp >= ? AND timestamp < ? ORDER BY timestamp LIMIT 20000',
+            return con.execute(f'SELECT {selected} FROM read_parquet(?) WHERE timestamp >= ? AND timestamp {end_operator} ? ORDER BY timestamp LIMIT 20000',
                                [str(path), start, end]).to_arrow_table()
 
     def fleet_reference(self, sensor, start, end, cutoff, demand_min, demand_max):
@@ -137,3 +140,8 @@ class FleetAccess:
         with duckdb.connect() as con:
             return con.execute('SELECT * FROM read_parquet(?) WHERE window_id = ? ORDER BY timestamp',
                                [str(path), window_id]).to_arrow_table()
+
+    def diagnostics(self):
+        """Open the generated operational diagnostic interface."""
+        from diagnostics.access import DiagnosticsAccess
+        return DiagnosticsAccess(fleet=self)

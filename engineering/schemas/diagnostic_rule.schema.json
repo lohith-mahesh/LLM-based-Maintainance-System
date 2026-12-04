@@ -1,0 +1,366 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:engine:diagnostic-rule:1.0",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "rule_id",
+    "version",
+    "name",
+    "display_title",
+    "description",
+    "subsystem",
+    "component_ids",
+    "category",
+    "tier",
+    "condition",
+    "expression",
+    "scope",
+    "primary_signal",
+    "input_signals",
+    "reference_support",
+    "data_quality",
+    "persistence",
+    "recovery",
+    "hysteresis",
+    "deduplication",
+    "manual_sections",
+    "maintenance_tasks",
+    "threshold_provenance",
+    "threshold_units",
+    "competing_explanations",
+    "assumptions",
+    "effective_from",
+    "synthetic",
+    "kind",
+    "fingerprint",
+    "required_derived_features",
+    "optional_corroborating_signals",
+    "evaluation_window",
+    "recurrence_behavior",
+    "applicability"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "rule_id": {
+      "type": "string",
+      "pattern": "^DIAG-[0-9]{3}$"
+    },
+    "version": {
+      "const": "1.0.0"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "display_title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "subsystem": {
+      "enum": [
+        "fan_compressor",
+        "turbine_thermal",
+        "fuel_combustion",
+        "lubrication",
+        "mechanical",
+        "pneumatic_control",
+        "instrumentation"
+      ]
+    },
+    "component_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^CMP-[0-9]{3}$"
+      }
+    },
+    "category": {
+      "enum": [
+        "ADVISORY",
+        "ALERT"
+      ]
+    },
+    "tier": {
+      "enum": [
+        1,
+        2,
+        3
+      ]
+    },
+    "scope": {
+      "enum": [
+        "sample",
+        "flight"
+      ]
+    },
+    "condition": {
+      "type": "object",
+      "required": [
+        "all"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "all": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 3,
+          "items": {
+            "$ref": "#/$defs/test"
+          }
+        }
+      }
+    },
+    "expression": {
+      "type": "string",
+      "minLength": 1
+    },
+    "primary_signal": {
+      "type": "string"
+    },
+    "input_signals": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "reference_support": {
+      "enum": [
+        "required",
+        "not_required"
+      ]
+    },
+    "data_quality": {
+      "type": "string"
+    },
+    "persistence": {
+      "type": "object",
+      "required": [
+        "consecutive_samples",
+        "consecutive_flights",
+        "sample_interval_seconds",
+        "minimum_valid_samples"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "consecutive_samples": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "consecutive_flights": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "sample_interval_seconds": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 300
+        },
+        "minimum_valid_samples": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "recovery": {
+      "type": "object",
+      "required": [
+        "consecutive_valid_samples",
+        "completed_flights"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "consecutive_valid_samples": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "completed_flights": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        }
+      }
+    },
+    "hysteresis": {
+      "type": "string"
+    },
+    "deduplication": {
+      "type": "string"
+    },
+    "manual_sections": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "maintenance_tasks": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "threshold_provenance": {
+      "type": "string"
+    },
+    "threshold_units": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "competing_explanations": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "assumptions": {
+      "type": "string"
+    },
+    "effective_from": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "synthetic": {
+      "const": true
+    },
+    "kind": {
+      "enum": [
+        "residual",
+        "corroborated",
+        "repeat",
+        "difference",
+        "missing",
+        "stuck",
+        "ood",
+        "trend"
+      ]
+    },
+    "fingerprint": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "required_derived_features": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "optional_corroborating_signals": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "evaluation_window": {
+      "enum": [
+        "within one flight",
+        "completed consecutive flights"
+      ]
+    },
+    "recurrence_behavior": {
+      "type": "string",
+      "minLength": 1
+    },
+    "applicability": {
+      "type": "object",
+      "required": [
+        "engine_model",
+        "operating_conditions",
+        "flight_phases",
+        "representation"
+      ],
+      "properties": {
+        "engine_model": {
+          "const": "generic-high-bypass-twin-spool"
+        },
+        "operating_conditions": {
+          "type": "string",
+          "minLength": 1
+        },
+        "flight_phases": {
+          "const": "not modeled"
+        },
+        "representation": {
+          "const": "historical_5min"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "$defs": {
+    "test": {
+      "type": "object",
+      "required": [
+        "metric",
+        "signal",
+        "operator",
+        "threshold"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "metric": {
+          "enum": [
+            "absolute",
+            "difference",
+            "missing_fraction",
+            "true_fraction",
+            "stuck",
+            "trend"
+          ]
+        },
+        "signal": {
+          "type": "string",
+          "pattern": "^(z_|measured_|op_|reference_ood)"
+        },
+        "other": {
+          "type": "string",
+          "pattern": "^(z_|measured_|op_)"
+        },
+        "operator": {
+          "enum": [
+            ">",
+            ">=",
+            "<",
+            "<="
+          ]
+        },
+        "threshold": {
+          "type": "number"
+        },
+        "minimum_other_range": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,163 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:engine:investigation-evidence:1.0",
+  "title": "Bounded synthetic diagnostic investigation evidence",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "engine_context",
+    "cutoff",
+    "prior_completed_flights",
+    "events",
+    "rules",
+    "incident",
+    "maintenance",
+    "manual_sections",
+    "computed_results",
+    "telemetry_windows",
+    "conditional_intervals",
+    "citations",
+    "truncated_events",
+    "provenance",
+    "synthetic"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "engine_context": {
+      "type": "object",
+      "required": [
+        "engine_id",
+        "baseline_age_years",
+        "baseline_accumulated_cycles",
+        "represented_completed_cycles",
+        "accumulated_cycles_at_cutoff",
+        "age_years_at_cutoff"
+      ]
+    },
+    "cutoff": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "prior_completed_flights": {
+      "type": "array",
+      "maxItems": 2,
+      "items": {
+        "type": "object"
+      }
+    },
+    "events": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 20,
+      "items": {
+        "type": "object"
+      }
+    },
+    "rules": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 20,
+      "items": {
+        "type": "object"
+      }
+    },
+    "incident": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "maintenance": {
+      "type": "array",
+      "maxItems": 50,
+      "items": {
+        "type": "object"
+      }
+    },
+    "manual_sections": {
+      "type": "array",
+      "maxItems": 10,
+      "items": {
+        "type": "object"
+      }
+    },
+    "computed_results": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 20,
+      "items": {
+        "type": "object"
+      }
+    },
+    "telemetry_windows": {
+      "type": "array",
+      "maxItems": 40,
+      "items": {
+        "type": "object",
+        "required": [
+          "anchor",
+          "start",
+          "end",
+          "sampling_seconds",
+          "representation",
+          "statistics",
+          "rows"
+        ],
+        "properties": {
+          "anchor": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "start": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "end": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "sampling_seconds": {
+            "const": 300
+          },
+          "representation": {
+            "const": "historical_5min"
+          },
+          "statistics": {
+            "type": "object"
+          },
+          "rows": {
+            "type": "array",
+            "maxItems": 20000
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "conditional_intervals": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object"
+      }
+    },
+    "citations": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "truncated_events": {
+      "type": "boolean"
+    },
+    "provenance": {
+      "const": "historical_5min_telemetry"
+    },
+    "synthetic": {
+      "const": true
+    }
+  },
+  "additionalProperties": false
+}

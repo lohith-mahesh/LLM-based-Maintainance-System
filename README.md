@@ -22,11 +22,15 @@ python3 -m venv .venv
 .venv/bin/python scripts/build_document_index.py
 .venv/bin/python scripts/validate_documentation.py
 .venv/bin/python scripts/review_phase2_examples.py
+.venv/bin/python scripts/calibrate_diagnostics.py
+.venv/bin/python scripts/build_diagnostic_rules.py
+.venv/bin/python scripts/run_diagnostics.py
+.venv/bin/python scripts/validate_diagnostics.py
 XDG_CACHE_HOME=/tmp/engine-cache MPLCONFIGDIR=/tmp/mpl-engine .venv/bin/python scripts/validate_fleet.py
 .venv/bin/python -m pytest -q
 ```
 
-The fleet generator automatically enriches its maintenance records and refuses to overwrite `data/processed/fleet_v1` or `evaluation/ground_truth/fleet_v1`. The window generator refuses to overwrite its existing output. Move an existing output aside before regenerating. Generated data and the source dataset are ignored by Git and need regeneration or separate preservation in a new environment. The original native-data export scripts remain available for research staging but are not required by the fleet generator.
+The fleet generator automatically enriches its maintenance records and refuses to overwrite `data/processed/fleet_v1` or `evaluation/ground_truth/fleet_v1`. The window and diagnostic generators refuse to overwrite their existing outputs. Move an existing output aside before regenerating. Generated data and the source dataset are ignored by Git and need regeneration or separate preservation in a new environment. The original native-data export scripts remain available for research staging but are not required by the fleet generator.
 
 ## Layout and access
 
@@ -36,4 +40,4 @@ The fleet generator automatically enriches its maintenance records and refuses t
 
 The eight documentation families are stored as authored Markdown and section records under `documentation/`. `documentation_tools.retrieval.DocumentationIndex` provides FTS5 search and exact section retrieval with effective-date and applicability filtering. Build the local index using `scripts/build_document_index.py`; it is generated and ignored by Git. See `documentation/evidence_citations.md` for exact citation shapes and the synthetic interval evaluator.
 
-The diagnostic rule, diagnostic event and investigation services remain unimplemented. Their evidence references return an unavailable status until later phases supply those records.
+`FleetAccess.diagnostics()` opens the Phase 3 operational diagnostic interface. Its 100 restricted declarative rules run against historical five-minute telemetry. `diagnostics.evidence.assemble` provides bounded, cutoff-aware evidence packages and assesses the three synthetic interval conditions. An active sample event represents the latest observed unresolved condition, not proof of continuous behavior between observations. Historical episodes without observed recovery remain `historical_unresolved` rather than being described as resolved. Counterfactual ten-second windows are excluded from historical diagnostics.

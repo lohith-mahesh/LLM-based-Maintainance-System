@@ -119,3 +119,8 @@ XDG_CACHE_HOME=/tmp/engine-cache MPLCONFIGDIR=/tmp/mpl-engine .venv/bin/python s
 ```
 
 The fleet and window generators refuse to overwrite existing generated outputs. Move those outputs aside before a repeat. Documentation generation verifies existing authored files against the generated content and refuses to overwrite a differing file. The raw-source acquisition depends on the independent mirror remaining accessible.
+
+
+## Phase 3 integration update
+
+The Phase 3 citation resolver now supports exact diagnostic-rule versions and fingerprints, diagnostic events, incidents and deterministic trigger-comparison results. Phase 2 historical manual and maintenance cutoff behavior remains unchanged. The Phase 3 report records the new diagnostic rules, generated events and evidence limitations.

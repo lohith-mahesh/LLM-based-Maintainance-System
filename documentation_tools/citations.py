@@ -45,13 +45,39 @@ def resolve(citation, cutoff, *, index=None, fleet=None):
             table = fleet.investigation_window(citation['engine_id'], citation['window_id'], cutoff)
             if not set(columns).issubset(table.column_names):
                 raise ValueError('unknown high-resolution measurement')
-            condition = pc.and_(pc.greater_equal(table['timestamp'], _utc(start)), pc.less(table['timestamp'], _utc(end)))
+            end_condition = pc.less_equal(table['timestamp'], _utc(end)) if citation.get('end_inclusive', False) else pc.less(table['timestamp'], _utc(end))
+            condition = pc.and_(pc.greater_equal(table['timestamp'], _utc(start)), end_condition)
             table = table.filter(condition).select(columns)
         else:
-            table = fleet.telemetry(citation['engine_id'], start, end, cutoff, columns)
+            table = fleet.telemetry(citation['engine_id'], start, end, cutoff, columns, include_end=citation.get('end_inclusive',False))
         if table.num_rows == 0 or set(table['flight_id'].to_pylist()) != {citation['flight_id']}:
             raise ValueError('telemetry window does not resolve to the cited flight')
         return {'status':'resolved', 'source_type':kind, 'table':table,
                 'representation':'independent_synthetic_scenario' if 'window_id' in citation else 'historical_5min'}
-    return {'status':'unavailable', 'source_type':kind,
-            'reason':'The requested evidence type has not been implemented in this phase.'}
+    if kind in ('diagnostic_rule','diagnostic_event','incident','computational_result'):
+        if kind in ('diagnostic_event','computational_result') and not citation.get('engine_id'):
+            return {'status':'unavailable','source_type':kind,'reason':'An engine identifier is required for exact resolution.'}
+        if kind=='computational_result' and not citation.get('event_id'):
+            return {'status':'unavailable','source_type':kind,'reason':'The originating event identifier is required.'}
+        from diagnostics.access import DiagnosticsAccess
+        access=DiagnosticsAccess(fleet=fleet)
+        if kind=='diagnostic_rule':
+            rule=access.rule(citation['rule_id'],cutoff,citation['rule_version'])
+            if rule is None:
+                return {'status':'unavailable','source_type':kind,'reason':'Rule version is unavailable at cutoff.'}
+            if citation.get('fingerprint') and citation['fingerprint'] != rule['fingerprint']:
+                raise ValueError('rule fingerprint does not match')
+            return {'status':'resolved','source_type':kind,'rule':rule}
+        if kind=='incident':
+            incident=access.incident(citation['engine_id'],citation['incident_id'],cutoff)
+            if incident is None: raise ValueError('incident unavailable at cutoff')
+            return {'status':'resolved','source_type':kind,'incident':incident}
+        event=access.event(citation['engine_id'],citation['event_id'],cutoff)
+        if event is None: raise ValueError('event unavailable at cutoff')
+        if kind=='diagnostic_event': return {'status':'resolved','source_type':kind,'event':event}
+        from diagnostics.evidence import computed_result
+        rule=access.rule(event['rule_id'],cutoff,event['rule_version'])
+        result=computed_result(event,rule)
+        if result['result_id'] != citation['result_id']: raise ValueError('computed result identifier does not match inputs')
+        return {'status':'resolved','source_type':kind,'result':result}
+    return {'status':'unavailable','source_type':kind,'reason':'Evidence type is unavailable.'}

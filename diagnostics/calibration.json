@@ -1,0 +1,181 @@
+{
+  "availability_semantics": "Synthetic pre-fleet calibration assumption",
+  "available_from": "2021-12-31T00:00:00Z",
+  "channels": {
+    "Nc": {
+      "floor": 2.0,
+      "q999_absolute_standardized": 1.4603190388583318,
+      "samples": 245760,
+      "threshold": 2.19
+    },
+    "Nf": {
+      "floor": 2.0,
+      "q999_absolute_standardized": 1.462783186090332,
+      "samples": 245760,
+      "threshold": 2.194
+    },
+    "P21": {
+      "floor": 2.0,
+      "q999_absolute_standardized": 1.5072863939261867,
+      "samples": 245760,
+      "threshold": 2.261
+    },
+    "P24": {
+      "floor": 2.0,
+      "q999_absolute_standardized": 1.490271534695631,
+      "samples": 245760,
+      "threshold": 2.235
+    },
+    "P40": {
+      "floor": 2.0,
+      "q999_absolute_standardized": 1.4380721664265883,
+      "samples": 245760,
+      "threshold": 2.157
+    },
+    "P50": {
+      "floor": 2.0,
+      "q999_absolute_standardized": 1.5146640916030034,
+      "samples": 245760,
+      "threshold": 2.272
+    },
+    "Ps30": {
+      "floor": 2.0,
+      "q999_absolute_standardized": 1.5459837666999372,
+      "samples": 245760,
+      "threshold": 2.319
+    },
+    "T24": {
+      "floor": 2.0,
+      "q999_absolute_standardized": 1.4369689414097626,
+      "samples": 245760,
+      "threshold": 2.155
+    },
+    "T30": {
+      "floor": 2.0,
+      "q999_absolute_standardized": 1.4305183171725595,
+      "samples": 245760,
+      "threshold": 2.146
+    },
+    "T48": {
+      "floor": 2.0,
+      "q999_absolute_standardized": 1.5544523794455356,
+      "samples": 245760,
+      "threshold": 2.332
+    },
+    "T50": {
+      "floor": 2.0,
+      "q999_absolute_standardized": 1.5499560688501974,
+      "samples": 245760,
+      "threshold": 2.325
+    },
+    "Wf": {
+      "floor": 2.0,
+      "q999_absolute_standardized": 1.483424519409903,
+      "samples": 245760,
+      "threshold": 2.225
+    },
+    "actuator_feedback": {
+      "floor": 0.8,
+      "q999_absolute_standardized": 0.021670341216070196,
+      "samples": 245760,
+      "threshold": 0.8
+    },
+    "bearing_temperature": {
+      "floor": 0.8,
+      "q999_absolute_standardized": 0.011039554660699261,
+      "samples": 245760,
+      "threshold": 0.8
+    },
+    "bleed_feedback": {
+      "floor": 0.8,
+      "q999_absolute_standardized": 0.021855433373712263,
+      "samples": 245760,
+      "threshold": 0.8
+    },
+    "bleed_pressure": {
+      "floor": 0.8,
+      "q999_absolute_standardized": 0.01096181755456216,
+      "samples": 245760,
+      "threshold": 0.8
+    },
+    "bleed_temperature": {
+      "floor": 0.8,
+      "q999_absolute_standardized": 0.004687163846681666,
+      "samples": 245760,
+      "threshold": 0.8
+    },
+    "core_vibration": {
+      "floor": 0.8,
+      "q999_absolute_standardized": 0.43922558081701396,
+      "samples": 245760,
+      "threshold": 0.8
+    },
+    "fan_vibration": {
+      "floor": 0.8,
+      "q999_absolute_standardized": 0.439206989305719,
+      "samples": 245760,
+      "threshold": 0.8
+    },
+    "fuel_feedback": {
+      "floor": 0.8,
+      "q999_absolute_standardized": 1.4680217415878902,
+      "samples": 245760,
+      "threshold": 2.202
+    },
+    "fuel_filter_dp": {
+      "floor": 0.8,
+      "q999_absolute_standardized": 0.0486233136083101,
+      "samples": 245760,
+      "threshold": 0.8
+    },
+    "fuel_pressure": {
+      "floor": 0.8,
+      "q999_absolute_standardized": 0.008732710603533094,
+      "samples": 245760,
+      "threshold": 0.8
+    },
+    "oil_filter_dp": {
+      "floor": 0.8,
+      "q999_absolute_standardized": 0.0627250177364895,
+      "samples": 245760,
+      "threshold": 0.8
+    },
+    "oil_pressure": {
+      "floor": 0.8,
+      "q999_absolute_standardized": 0.02448493271240806,
+      "samples": 245760,
+      "threshold": 0.8
+    },
+    "oil_quantity": {
+      "floor": 0.8,
+      "q999_absolute_standardized": 0.022043571885414035,
+      "samples": 245760,
+      "threshold": 0.8
+    },
+    "oil_scavenge": {
+      "floor": 0.8,
+      "q999_absolute_standardized": 1.510834822691163,
+      "samples": 245760,
+      "threshold": 2.266
+    },
+    "oil_supply": {
+      "floor": 0.8,
+      "q999_absolute_standardized": 1.5294727545375484,
+      "samples": 245760,
+      "threshold": 2.294
+    },
+    "oil_temperature": {
+      "floor": 0.8,
+      "q999_absolute_standardized": 0.015209874233956176,
+      "samples": 245760,
+      "threshold": 0.8
+    }
+  },
+  "id": "CAL-SYNTHETIC-001",
+  "method": "Independent simulated healthy engine offsets and noise, 99.9th percentile times 1.5 with declared floors; no operational fleet or hidden labels.",
+  "population": "256 synthetic healthy engines, 40 representative flights and 24 observations per flight",
+  "reference_model": "ncm-healthy-1",
+  "schema_version": "1.0",
+  "seed": 3122021,
+  "source_model": "Phase 1 residual-noise specification"
+}
