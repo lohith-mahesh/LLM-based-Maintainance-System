@@ -215,7 +215,7 @@ def assemble(engine_id, cutoff, *, event_id=None, incident_id=None, max_events=1
         citations.append({'source_type':'maintenance','evidence_id':item['record_id'],'record_id':item['record_id']})
     for window in telemetry:
         flights={row['flight_id'] for row in window['rows']}
-        sensors=[name for name in window['rows'][0] if name.startswith('measured_')]
+        sensors=[name for name in window['rows'][0] if name.startswith(('measured_','expected_','z_'))]
         if len(flights)==1 and sensors:
             citations.append({'source_type':'telemetry','evidence_id':'TEL-'+hashlib.sha256(json.dumps(window,sort_keys=True).encode()).hexdigest()[:16].upper(),
                               'engine_id':engine_id,'flight_id':next(iter(flights)),'start':window['start'],'end':window['end'],

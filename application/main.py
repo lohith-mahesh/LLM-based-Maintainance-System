@@ -9,7 +9,7 @@ from fastapi import FastAPI, HTTPException, Query, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse, FileResponse
 from fastapi.staticfiles import StaticFiles
-from pydantic import BaseModel, ConfigDict, Field
+from pydantic import BaseModel, ConfigDict, Field, model_validator
 from dotenv import load_dotenv
 from simulator.access import FleetAccess
 from diagnostics.access import DiagnosticsAccess, read_records, timestamp
@@ -238,6 +238,15 @@ def manual(section_id:str,cutoff:datetime,revision:str|None=None):
 @app.get('/api/engines/{engine_id}/events/{event_id}/evidence')
 def evidence(engine_id:str,event_id:str,cutoff:datetime):return clean(assemble(engine_id,utc(cutoff),event_id=event_id,max_events=4))
 
+@app.get('/api/engines/{engine_id}/incidents/{incident_id}/evidence')
+def incident_evidence(engine_id:str,incident_id:str,cutoff:datetime):return clean(assemble(engine_id,utc(cutoff),incident_id=incident_id,max_events=4))
+
+@app.get('/api/engines/{engine_id}/facts')
+def verified_facts(engine_id:str,cutoff:datetime,event_id:str|None=None,incident_id:str|None=None):
+    if bool(event_id)==bool(incident_id):raise ValueError('Choose exactly one event or incident')
+    package,_,_=investigation.prepare(engine_id,event_id or incident_id,utc(cutoff))
+    return clean({'fact_registry':package['fact_registry'],'citations':package['citations']})
+
 class CitationRequest(BaseModel):
     model_config=ConfigDict(extra='forbid')
     citation:dict
@@ -245,6 +254,19 @@ class CitationRequest(BaseModel):
 @app.post('/api/citations/resolve')
 def citation(req:CitationRequest):
     moment=utc(req.cutoff); c=req.citation
+    if c.get('source_type')=='engine_context':
+        engine=c.get('engine_id','')
+        if c.get('evidence_id')!='CTX-'+engine: raise ValueError('Invalid engine context citation')
+        return clean({'status':'resolved','source':FleetAccess().engine_context_at(engine,moment)})
+    if c.get('source_type')=='engineering_fact':
+        engine=c.get('engine_id','');target=c.get('target_id','');identifier=c.get('evidence_id','')
+        p,_,_=investigation.prepare(engine,target,moment)
+        value=next((x for x in p['fact_registry']['facts'] if x['fact_id']==identifier),None)
+        if value is None:
+            value=state.get_fact(identifier,engine,moment.isoformat())
+            if not value or value['details'].get('target_id')!=target or not state.get_computation(value['source_evidence_id'],engine,moment.isoformat()):
+                raise ValueError('Fact is unavailable for this investigation and cutoff')
+        return clean({'status':'resolved','fact':value})
     if c.get('source_type')=='application_computation':
         value=state.get_computation(c.get('evidence_id',''),c.get('engine_id',''),moment.isoformat())
         if not value:raise ValueError('Computation unavailable at cutoff')
@@ -278,19 +300,25 @@ def workflow(engine_id:str,target_id:str,req:WorkflowRequest):
 class InvestigationRequest(BaseModel):
     model_config=ConfigDict(extra='forbid')
     engine_id:str
-    event_id:str
+    event_id:str|None=None
+    incident_id:str|None=None
     cutoff:datetime
     regenerate:bool=False
+    @model_validator(mode='after')
+    def target(self):
+        if bool(self.event_id)==bool(self.incident_id): raise ValueError('Choose exactly one event or incident')
+        return self
 @app.post('/api/investigations')
-def generate(req:InvestigationRequest):return clean(investigation.generate(req.engine_id,req.event_id,utc(req.cutoff),req.regenerate))
+def generate(req:InvestigationRequest):return clean(investigation.generate(req.engine_id,req.event_id or req.incident_id,utc(req.cutoff),req.regenerate))
 
 @app.get('/api/investigations')
 def inv_history(engine_id:str):
     f,_=instance();f.engine_lookup(engine_id);return clean(state.history(engine_id))
 
 @app.get('/api/investigations/cache')
-def inv_cache(engine_id:str,event_id:str,cutoff:datetime):
-    _,_,key=investigation.prepare(engine_id,event_id,utc(cutoff))
+def inv_cache(engine_id:str,cutoff:datetime,event_id:str|None=None,incident_id:str|None=None):
+    if bool(event_id)==bool(incident_id):raise ValueError('Choose exactly one event or incident')
+    _,_,key=investigation.prepare(engine_id,event_id or incident_id,utc(cutoff))
     row=state.cached(key)
     return clean({**row,'cached':True}) if row else None
 

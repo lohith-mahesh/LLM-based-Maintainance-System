@@ -6,18 +6,25 @@ from simulator.access import FleetAccess
 from documentation_tools.retrieval import DocumentationIndex
 from documentation_tools.citations import resolve
 from diagnostics.evidence import clean
+from application.facts import signal_metadata
 from application import state
 
 TOOL_NAMES={'get_engine_context','get_diagnostic_event','get_diagnostic_rule','get_related_events','get_telemetry_window',
             'compute_signal_statistics','compute_signal_trend','compare_signals','get_maintenance_history',
             'search_manuals','get_manual_section','assess_maintenance_intervals','compare_fleet_baseline',
-            'get_applicable_limits','resolve_evidence'}
+            'get_applicable_limits','resolve_evidence','completed_flight_trend','maintenance_comparison'}
 
 def _object(args,allowed):
     if not isinstance(args,dict) or set(args)-allowed: raise ValueError('invalid tool arguments')
 
 def dispatch(name,args,package,cutoff):
     if name not in TOOL_NAMES: raise ValueError('tool is not allowed')
+    if name in ('completed_flight_trend','maintenance_comparison'):
+        from application import analytics,facts
+        result=(analytics.completed_flight_trend(args,package,cutoff) if name=='completed_flight_trend'
+                else analytics.maintenance_comparison(args,package,cutoff))
+        if 'fact_registry' in package: result['fact']=facts.add_computation(package,result)
+        return result
     engine=package['engine_context']['engine_id']; windows=package['telemetry_windows']; rows=[]
     for w in windows:
         for row in w['rows']:
@@ -42,6 +49,10 @@ def dispatch(name,args,package,cutoff):
         if not citation: raise ValueError('citation is outside the investigation evidence')
         if citation['source_type']=='application_computation':
             result=state.get_computation(identifier,engine,cutoff.isoformat())
+        elif citation['source_type']=='engineering_fact':
+            result=next((f for f in package.get('fact_registry',{}).get('facts',[]) if f['fact_id']==identifier),None)
+        elif citation['source_type']=='engine_context':
+            result=package['engine_context'] if citation.get('engine_id')==engine else None
         elif citation['source_type']=='interval_assessment':
             result=next((i for i in package['conditional_intervals'] if i['interval_id']==identifier),None)
         else: result=resolve(citation,cutoff)
@@ -75,7 +86,8 @@ def dispatch(name,args,package,cutoff):
         if not levels: raise ValueError('operating demand unavailable')
         lower=min(levels)-5; upper=max(levels)+5
         reference=clean(fleet.fleet_reference(signal,first,last,cutoff,lower,upper).to_pylist()[0])
-        payload={'type':name,'engine_id':engine,'cutoff':cutoff.isoformat(),'input_references':references,
+        payload={'type':name,'engine_id':engine,'cutoff':cutoff.isoformat(),'target':package.get('target'),
+                 'units':signal_metadata(signal)[1],'input_references':references,
                  'time_range':{'start':first.isoformat(),'end':last.isoformat()},
                  'parameters':{'signal':signal,'demand_min':lower,'demand_max':upper},'result':reference,
                  'limitations':['Observable demand-matched fleet sample; includes the selected engine and may include degraded engines. It is not a healthy baseline.']}
@@ -89,7 +101,7 @@ def dispatch(name,args,package,cutoff):
         if signal not in available: raise ValueError('signal is not available in the scoped telemetry window')
         values=[(r['timestamp'],float(r[signal])) for r in rows if r.get(signal) is not None and math.isfinite(float(r[signal]))]
         if len(values)<2: raise ValueError('at least two valid observations required')
-        arr=np.asarray([v for _,v in values]); unit='standardized residual' if signal.startswith('z_') else 'sensor native or synthetic units; see sensor catalogue'
+        arr=np.asarray([v for _,v in values]); unit=signal_metadata(signal)[1]
         if name=='compute_signal_statistics':
             result={'signal':signal,'units':unit,'valid_count':len(arr),'missing_count':len(rows)-len(arr),
               'mean':float(np.mean(arr)),'median':float(np.median(arr)),'minimum':float(np.min(arr)),
@@ -119,11 +131,14 @@ def dispatch(name,args,package,cutoff):
             result={'signals':[signal,other],'paired_count':len(x),'mean_difference':float(np.mean(x-y)),
                     'correlation':float(np.corrcoef(x,y)[0,1]) if np.std(x)>0 and np.std(y)>0 else None,'units':unit}
         else: raise ValueError('unsupported tool')
-        payload={'type':name,'engine_id':engine,'cutoff':cutoff.isoformat(),'input_references':references,
+        payload={'type':name,'engine_id':engine,'cutoff':cutoff.isoformat(),'target':package.get('target'),'units':unit,'input_references':references,
                  'time_range':{'start':values[0][0],'end':values[-1][0]},'parameters':args,'result':result,
                  'limitations':['Five-minute sampled synthetic data; no continuous persistence or causal claim.']}
         identifier='CALC-'+hashlib.sha256(json.dumps(payload,sort_keys=True,separators=(',',':')).encode()).hexdigest()[:20].upper()
         state.put_computation(identifier,engine,cutoff.isoformat(),payload)
         citation={'source_type':'application_computation','evidence_id':identifier,'engine_id':engine}
         package['citations'].append(citation);result={'evidence_id':identifier,**payload}
+    if isinstance(result,dict) and str(result.get('evidence_id','')).startswith('CALC-') and 'fact_registry' in package:
+        from application import facts
+        result['fact']=facts.add_computation(package,result)
     return clean(result)

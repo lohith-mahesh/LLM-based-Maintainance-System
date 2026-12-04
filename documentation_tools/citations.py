@@ -36,10 +36,18 @@ def resolve(citation, cutoff, *, index=None, fleet=None):
         fleet = fleet or FleetAccess()
         start = datetime.fromisoformat(citation['start'].replace('Z','+00:00'))
         end = datetime.fromisoformat(citation['end'].replace('Z','+00:00'))
-        if any(not name.startswith('measured_') for name in citation['sensors']):
-            raise ValueError('telemetry citations require measured sensor fields')
+        # Only documented operational channels and their named derived fields are
+        # eligible. Evaluation-only columns are never addressable as citations.
+        catalogue=json.loads((ROOT/'engineering/sensors.json').read_text())['items']
+        names={item['name'] for item in catalogue if item.get('normalization')}
+        allowed={prefix+name for name in names for prefix in ('measured_','expected_','residual_','relative_','z_')}
+        allowed.update(('op_alt','op_Mach','op_TRA','op_T2','reference_ood'))
+        if not set(citation['sensors']).issubset(allowed):
+            raise ValueError('telemetry citation contains an unsupported operational field')
         columns = ['flight_id','timestamp'] + citation['sensors']
         if 'window_id' in citation:
+            if any(not name.startswith('measured_') for name in citation['sensors']):
+                raise ValueError('scenario-window citations require measured sensor fields')
             if not _utc(start) < _utc(end) or _utc(end) > _utc(cutoff):
                 raise ValueError('window bounds exceed the historical cutoff')
             table = fleet.investigation_window(citation['engine_id'], citation['window_id'], cutoff)

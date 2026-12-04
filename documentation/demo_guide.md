@@ -10,3 +10,9 @@ This is a synthetic engineering demonstration, not aircraft maintenance or an op
 6. For a conditional interval example use `ENG-054`, `EVT-D61ACB8EE55A2268AC52`. `INT-77-001` is not applicable at `2022-04-23 01:55 UTC` and is applicable at `2022-04-25 01:55 UTC` when the additional completed-flight evidence is available. This fictional inspection interval does not establish safe continued operation.
 
 Other generated scenario identifiers include `ENG-002` with no currently active event, `ENG-007` with an isolated advisory, `ENG-008` with multiple incidents and a tier-one advisory and alert, `ENG-033` with a tier-three alert, and `ENG-014` with fourteen current rule conditions. Counts and cases should be rechecked if data or rules are regenerated.
+
+## Stabilized fact view and portable cache
+
+The event and incident views show backend-verified fact tables even without hosted inference. Select a fact identifier to inspect its value, sensor/component association, cutoff, comparison and source. An incident's **Investigate incident** control requests a genuine incident-scoped assessment. Model interpretations are qualitative and require review; a clear reference-support flag does not validate the reference model.
+
+For an offline demonstration, transfer the compatible synthetic data and export/import a locally generated snapshot as described in README.md. Snapshot integrity checks do not prove the provenance of an untrusted file. The final stabilization report records actual verification and the unresolved model-interpretation blocker.

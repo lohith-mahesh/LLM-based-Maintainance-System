@@ -23,6 +23,8 @@ def connect():
        investigation_id TEXT NOT NULL, role TEXT NOT NULL, content TEXT NOT NULL, created TEXT NOT NULL);
        CREATE TABLE IF NOT EXISTS computations (id TEXT PRIMARY KEY, engine_id TEXT NOT NULL,
        cutoff TEXT NOT NULL, payload TEXT NOT NULL);
+       CREATE TABLE IF NOT EXISTS engineering_facts (id TEXT PRIMARY KEY, engine_id TEXT NOT NULL,
+       cutoff TEXT NOT NULL, payload TEXT NOT NULL);
        CREATE TABLE IF NOT EXISTS workflow (engine_id TEXT NOT NULL, target_id TEXT NOT NULL,
        state TEXT NOT NULL, updated TEXT NOT NULL, PRIMARY KEY(engine_id,target_id));''')
     return db
@@ -65,6 +67,15 @@ def put_computation(id,engine,cutoff,payload):
 
 def get_computation(id,engine,cutoff):
     with connect() as db: row=db.execute('SELECT * FROM computations WHERE id=? AND engine_id=? AND cutoff<=?',(id,engine,cutoff)).fetchone()
+    return json.loads(row['payload']) if row else None
+
+def put_fact(fact):
+    stamp=datetime.fromisoformat(fact['cutoff'].replace('Z','+00:00')).astimezone(timezone.utc).isoformat()
+    with connect() as db: db.execute('INSERT OR REPLACE INTO engineering_facts VALUES (?,?,?,?)',
+        (fact['fact_id'],fact['engine_id'],stamp,json.dumps(fact,allow_nan=False)))
+
+def get_fact(id,engine,cutoff):
+    with connect() as db: row=db.execute('SELECT payload FROM engineering_facts WHERE id=? AND engine_id=? AND cutoff<=?',(id,engine,cutoff)).fetchone()
     return json.loads(row['payload']) if row else None
 
 def workflow(engine,target,state=None):
